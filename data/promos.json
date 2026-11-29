@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-28",
+ "updatedAt": "2026-11-29",
  "current": {
   "holidayEnabled": true,
   "tierPricing": {
@@ -563,35 +563,35 @@
    "key": "banner:limited time | save 47% on our best-selling cookware sets | shop now →",
    "title": "LIMITED TIME | Save 47% on Our Best-Selling Cookware Sets | Shop Now →",
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-11-28"
+   "lastSeen": "2026-11-29"
   },
   {
    "kind": "banner",
    "key": "banner:47% off",
    "title": "47% off",
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-11-28"
+   "lastSeen": "2026-11-29"
   },
   {
    "kind": "banner",
    "key": "banner:43% off",
    "title": "43% off",
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-11-28"
+   "lastSeen": "2026-11-29"
   },
   {
    "kind": "banner",
    "key": "banner:45% off",
    "title": "45% off",
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-11-28"
+   "lastSeen": "2026-11-29"
   },
   {
    "kind": "banner",
    "key": "banner:48% off",
    "title": "48% off",
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-11-28"
+   "lastSeen": "2026-11-29"
   },
   {
    "kind": "tiers",
@@ -614,7 +614,7 @@
     ]
    },
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-11-28"
+   "lastSeen": "2026-11-29"
   },
   {
    "kind": "tier-price",
@@ -628,7 +628,7 @@
     ]
    },
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-11-28"
+   "lastSeen": "2026-11-29"
   },
   {
    "kind": "tier-price",
@@ -642,7 +642,7 @@
     ]
    },
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-11-28"
+   "lastSeen": "2026-11-29"
   },
   {
    "kind": "tier-price",
@@ -656,7 +656,7 @@
     ]
    },
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-11-28"
+   "lastSeen": "2026-11-29"
   },
   {
    "kind": "tier-price",
@@ -670,7 +670,7 @@
     ]
    },
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-11-28"
+   "lastSeen": "2026-11-29"
   },
   {
    "kind": "tier-price",
@@ -684,7 +684,7 @@
     ]
    },
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-11-28"
+   "lastSeen": "2026-11-29"
   },
   {
    "kind": "tier-price",
@@ -698,7 +698,7 @@
     ]
    },
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-11-28"
+   "lastSeen": "2026-11-29"
   },
   {
    "kind": "tier-price",
@@ -712,7 +712,7 @@
     ]
    },
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-11-28"
+   "lastSeen": "2026-11-29"
   },
   {
    "kind": "tier-price",
@@ -726,7 +726,7 @@
     ]
    },
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-11-28"
+   "lastSeen": "2026-11-29"
   },
   {
    "kind": "tier-price",
@@ -740,7 +740,7 @@
     ]
    },
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-11-28"
+   "lastSeen": "2026-11-29"
   },
   {
    "kind": "tier-price",
@@ -754,7 +754,7 @@
     ]
    },
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-11-28"
+   "lastSeen": "2026-11-29"
   },
   {
    "kind": "tier-price",
@@ -768,7 +768,7 @@
     ]
    },
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-11-28"
+   "lastSeen": "2026-11-29"
   },
   {
    "kind": "tier-price",
@@ -782,7 +782,7 @@
     ]
    },
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-11-28"
+   "lastSeen": "2026-11-29"
   },
   {
    "kind": "gift",
@@ -796,7 +796,7 @@
     "group": "control"
    },
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-11-28"
+   "lastSeen": "2026-11-29"
   },
   {
    "kind": "gift",
@@ -810,7 +810,7 @@
     "group": "flat20"
    },
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-11-28"
+   "lastSeen": "2026-11-29"
   },
   {
    "kind": "shipping",
@@ -820,42 +820,42 @@
     "threshold": 90
    },
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-11-28"
+   "lastSeen": "2026-11-29"
   },
   {
    "kind": "banner",
    "key": "banner:carts $725*+ receive a free enameled cast iron dutch oven",
    "title": "Carts $725*+ receive a FREE Enameled Cast Iron Dutch Oven",
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-11-28"
+   "lastSeen": "2026-11-29"
   },
   {
    "kind": "banner",
    "key": "banner:25% off + free cast iron dutch oven",
    "title": "25% Off + Free Cast Iron Dutch Oven",
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-11-28"
+   "lastSeen": "2026-11-29"
   },
   {
    "kind": "banner",
    "key": "banner:congrats! free enameled cast iron dutch oven* has been added to your cart!",
    "title": "Congrats! FREE Enameled Cast Iron Dutch Oven* has been added to your cart!",
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-11-28"
+   "lastSeen": "2026-11-29"
   },
   {
    "kind": "banner",
    "key": "banner:our biggest sale of the year",
    "title": "Our Biggest Sale of the Year",
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-11-28"
+   "lastSeen": "2026-11-29"
   },
   {
    "kind": "banner",
    "key": "banner:save up to 25% off + unlock a free dutch oven",
    "title": "Save up to 25% off + unlock a Free Dutch Oven",
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-11-28"
+   "lastSeen": "2026-11-29"
   },
   {
    "kind": "add-on",
@@ -869,7 +869,7 @@
     "label": "Utensil Holder"
    },
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-11-28"
+   "lastSeen": "2026-11-29"
   },
   {
    "kind": "add-on",
@@ -883,7 +883,7 @@
     "label": "Utensil Holder"
    },
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-11-28"
+   "lastSeen": "2026-11-29"
   },
   {
    "kind": "add-on",
@@ -897,7 +897,7 @@
     "label": "Utensil Holder"
    },
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-11-28"
+   "lastSeen": "2026-11-29"
   },
   {
    "kind": "banner",

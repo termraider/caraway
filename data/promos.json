@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01",
+ "updatedAt": "2026-12-02",
  "current": {
   "holidayEnabled": true,
   "tierPricing": {
@@ -428,7 +428,7 @@
      "key": "holiday-offer",
      "variant": "control"
     },
-    "completedMessage": "🎉 Best Deal Unlocked! 25% off + FREE Dutch Oven!",
+    "completedMessage": "🎉 Best Deal Unlocked! 25% off + FREE Mini Glass Airtight Set ",
     "progressCalculation": "pre-discount",
     "tiers": [
      {
@@ -459,9 +459,9 @@
       "title": "Free Gift",
       "amount": 966.66,
       "applyCode": "",
-      "progressMessage": "Spend {{remaining}} more to unlock a FREE Dutch Oven!",
-      "giftHandle": "cast-iron-dutch-oven-and-lid-gwp",
-      "giftTitle": "6.5 qt Enameled Cast Iron Dutch Oven - GWP"
+      "progressMessage": "Spend {{remaining}} more to unlock a FREE Mini Airtight Storage Set!",
+      "giftHandle": "4pc-mini-airtight-storage-container-set-gwp",
+      "giftTitle": "4pc Mini Airtight Storage Container Set GWP"
      }
     ]
    },
@@ -531,11 +531,11 @@
    "48% off",
    "45% off",
    "43% off",
-   "Carts $725*+ receive a FREE Enameled Cast Iron Dutch Oven",
-   "25% Off + Free Cast Iron Dutch Oven",
+   "Carts $725*+ receive a FREE Mini Glass Airtight Set",
+   "25% Off + Free Mini Glass Airtight Set",
    "Congrats! FREE Enameled Cast Iron Dutch Oven* has been added to your cart!",
    "Our Biggest Sale of the Year",
-   "Save up to 25% off + unlock a Free Dutch Oven"
+   "Save up to 25% off + unlock a Free Mini Glass Airtight Set"
   ],
   "addOnDeals": [
    {
@@ -563,39 +563,74 @@
  },
  "log": [
   {
+   "kind": "gift",
+   "key": "gift:4pc-mini-airtight-storage-container-set-gwp:966.66:control",
+   "title": "Free 4pc Mini Airtight Storage Container Set GWP when the cart reaches $966.66 before discounts",
+   "detail": {
+    "giftHandle": "4pc-mini-airtight-storage-container-set-gwp",
+    "giftTitle": "4pc Mini Airtight Storage Container Set GWP",
+    "threshold": 966.66,
+    "bar": "Holiday Tiers - 4 Tiers",
+    "group": "control"
+   },
+   "firstSeen": "2026-12-02",
+   "lastSeen": "2026-12-02"
+  },
+  {
+   "kind": "banner",
+   "key": "banner:carts $725*+ receive a free mini glass airtight set",
+   "title": "Carts $725*+ receive a FREE Mini Glass Airtight Set",
+   "firstSeen": "2026-12-02",
+   "lastSeen": "2026-12-02"
+  },
+  {
+   "kind": "banner",
+   "key": "banner:25% off + free mini glass airtight set",
+   "title": "25% Off + Free Mini Glass Airtight Set",
+   "firstSeen": "2026-12-02",
+   "lastSeen": "2026-12-02"
+  },
+  {
+   "kind": "banner",
+   "key": "banner:save up to 25% off + unlock a free mini glass airtight set",
+   "title": "Save up to 25% off + unlock a Free Mini Glass Airtight Set",
+   "firstSeen": "2026-12-02",
+   "lastSeen": "2026-12-02"
+  },
+  {
    "kind": "banner",
    "key": "banner:limited time | save 47% on our best-selling cookware sets | shop now →",
    "title": "LIMITED TIME | Save 47% on Our Best-Selling Cookware Sets | Shop Now →",
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-12-01"
+   "lastSeen": "2026-12-02"
   },
   {
    "kind": "banner",
    "key": "banner:47% off",
    "title": "47% off",
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-01"
+   "lastSeen": "2026-12-02"
   },
   {
    "kind": "banner",
    "key": "banner:43% off",
    "title": "43% off",
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-01"
+   "lastSeen": "2026-12-02"
   },
   {
    "kind": "banner",
    "key": "banner:45% off",
    "title": "45% off",
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-01"
+   "lastSeen": "2026-12-02"
   },
   {
    "kind": "banner",
    "key": "banner:48% off",
    "title": "48% off",
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-01"
+   "lastSeen": "2026-12-02"
   },
   {
    "kind": "tiers",
@@ -618,7 +653,7 @@
     ]
    },
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-01"
+   "lastSeen": "2026-12-02"
   },
   {
    "kind": "tier-price",
@@ -632,7 +667,7 @@
     ]
    },
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-01"
+   "lastSeen": "2026-12-02"
   },
   {
    "kind": "tier-price",
@@ -646,7 +681,7 @@
     ]
    },
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-01"
+   "lastSeen": "2026-12-02"
   },
   {
    "kind": "tier-price",
@@ -660,7 +695,7 @@
     ]
    },
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-01"
+   "lastSeen": "2026-12-02"
   },
   {
    "kind": "tier-price",
@@ -674,7 +709,7 @@
     ]
    },
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-01"
+   "lastSeen": "2026-12-02"
   },
   {
    "kind": "tier-price",
@@ -688,7 +723,7 @@
     ]
    },
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-01"
+   "lastSeen": "2026-12-02"
   },
   {
    "kind": "tier-price",
@@ -702,7 +737,7 @@
     ]
    },
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-01"
+   "lastSeen": "2026-12-02"
   },
   {
    "kind": "tier-price",
@@ -716,7 +751,7 @@
     ]
    },
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-01"
+   "lastSeen": "2026-12-02"
   },
   {
    "kind": "tier-price",
@@ -730,7 +765,7 @@
     ]
    },
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-01"
+   "lastSeen": "2026-12-02"
   },
   {
    "kind": "tier-price",
@@ -744,7 +779,7 @@
     ]
    },
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-01"
+   "lastSeen": "2026-12-02"
   },
   {
    "kind": "tier-price",
@@ -758,7 +793,7 @@
     ]
    },
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-01"
+   "lastSeen": "2026-12-02"
   },
   {
    "kind": "tier-price",
@@ -772,7 +807,7 @@
     ]
    },
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-01"
+   "lastSeen": "2026-12-02"
   },
   {
    "kind": "tier-price",
@@ -786,21 +821,7 @@
     ]
    },
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-01"
-  },
-  {
-   "kind": "gift",
-   "key": "gift:cast-iron-dutch-oven-and-lid-gwp:966.66:control",
-   "title": "Free 6.5 qt Enameled Cast Iron Dutch Oven - GWP when the cart reaches $966.66 before discounts",
-   "detail": {
-    "giftHandle": "cast-iron-dutch-oven-and-lid-gwp",
-    "giftTitle": "6.5 qt Enameled Cast Iron Dutch Oven - GWP",
-    "threshold": 966.66,
-    "bar": "Holiday Tiers - 4 Tiers",
-    "group": "control"
-   },
-   "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-01"
+   "lastSeen": "2026-12-02"
   },
   {
    "kind": "gift",
@@ -814,7 +835,7 @@
     "group": "flat20"
    },
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-01"
+   "lastSeen": "2026-12-02"
   },
   {
    "kind": "shipping",
@@ -822,6 +843,76 @@
    "title": "Free shipping on orders $90+",
    "detail": {
     "threshold": 90
+   },
+   "firstSeen": "2026-11-24",
+   "lastSeen": "2026-12-02"
+  },
+  {
+   "kind": "banner",
+   "key": "banner:congrats! free enameled cast iron dutch oven* has been added to your cart!",
+   "title": "Congrats! FREE Enameled Cast Iron Dutch Oven* has been added to your cart!",
+   "firstSeen": "2026-11-24",
+   "lastSeen": "2026-12-02"
+  },
+  {
+   "kind": "banner",
+   "key": "banner:our biggest sale of the year",
+   "title": "Our Biggest Sale of the Year",
+   "firstSeen": "2026-11-24",
+   "lastSeen": "2026-12-02"
+  },
+  {
+   "kind": "add-on",
+   "key": "add-on:kitchen-utensil-holder:utensil-set:amount:25",
+   "title": "kitchen-utensil-holder $25 off when added with utensil-set",
+   "detail": {
+    "host": "utensil-set",
+    "handle": "kitchen-utensil-holder",
+    "type": "amount",
+    "value": 25,
+    "label": "Utensil Holder"
+   },
+   "firstSeen": "2026-11-24",
+   "lastSeen": "2026-12-02"
+  },
+  {
+   "kind": "add-on",
+   "key": "add-on:kitchen-utensil-holder:mini-utensil-set:amount:25",
+   "title": "kitchen-utensil-holder $25 off when added with mini-utensil-set",
+   "detail": {
+    "host": "mini-utensil-set",
+    "handle": "kitchen-utensil-holder",
+    "type": "amount",
+    "value": 25,
+    "label": "Utensil Holder"
+   },
+   "firstSeen": "2026-11-24",
+   "lastSeen": "2026-12-02"
+  },
+  {
+   "kind": "add-on",
+   "key": "add-on:kitchen-utensil-holder:utensil-and-minis-set:amount:25",
+   "title": "kitchen-utensil-holder $25 off when added with utensil-and-minis-set",
+   "detail": {
+    "host": "utensil-and-minis-set",
+    "handle": "kitchen-utensil-holder",
+    "type": "amount",
+    "value": 25,
+    "label": "Utensil Holder"
+   },
+   "firstSeen": "2026-11-24",
+   "lastSeen": "2026-12-02"
+  },
+  {
+   "kind": "gift",
+   "key": "gift:cast-iron-dutch-oven-and-lid-gwp:966.66:control",
+   "title": "Free 6.5 qt Enameled Cast Iron Dutch Oven - GWP when the cart reaches $966.66 before discounts",
+   "detail": {
+    "giftHandle": "cast-iron-dutch-oven-and-lid-gwp",
+    "giftTitle": "6.5 qt Enameled Cast Iron Dutch Oven - GWP",
+    "threshold": 966.66,
+    "bar": "Holiday Tiers - 4 Tiers",
+    "group": "control"
    },
    "firstSeen": "2026-11-24",
    "lastSeen": "2026-12-01"
@@ -842,64 +933,8 @@
   },
   {
    "kind": "banner",
-   "key": "banner:congrats! free enameled cast iron dutch oven* has been added to your cart!",
-   "title": "Congrats! FREE Enameled Cast Iron Dutch Oven* has been added to your cart!",
-   "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-01"
-  },
-  {
-   "kind": "banner",
-   "key": "banner:our biggest sale of the year",
-   "title": "Our Biggest Sale of the Year",
-   "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-01"
-  },
-  {
-   "kind": "banner",
    "key": "banner:save up to 25% off + unlock a free dutch oven",
    "title": "Save up to 25% off + unlock a Free Dutch Oven",
-   "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-01"
-  },
-  {
-   "kind": "add-on",
-   "key": "add-on:kitchen-utensil-holder:utensil-set:amount:25",
-   "title": "kitchen-utensil-holder $25 off when added with utensil-set",
-   "detail": {
-    "host": "utensil-set",
-    "handle": "kitchen-utensil-holder",
-    "type": "amount",
-    "value": 25,
-    "label": "Utensil Holder"
-   },
-   "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-01"
-  },
-  {
-   "kind": "add-on",
-   "key": "add-on:kitchen-utensil-holder:mini-utensil-set:amount:25",
-   "title": "kitchen-utensil-holder $25 off when added with mini-utensil-set",
-   "detail": {
-    "host": "mini-utensil-set",
-    "handle": "kitchen-utensil-holder",
-    "type": "amount",
-    "value": 25,
-    "label": "Utensil Holder"
-   },
-   "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-01"
-  },
-  {
-   "kind": "add-on",
-   "key": "add-on:kitchen-utensil-holder:utensil-and-minis-set:amount:25",
-   "title": "kitchen-utensil-holder $25 off when added with utensil-and-minis-set",
-   "detail": {
-    "host": "utensil-and-minis-set",
-    "handle": "kitchen-utensil-holder",
-    "type": "amount",
-    "value": 25,
-    "label": "Utensil Holder"
-   },
    "firstSeen": "2026-11-24",
    "lastSeen": "2026-12-01"
   },

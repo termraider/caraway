@@ -2,6 +2,18 @@
  "runs": [
   {
    "date": "2026-12-03",
+   "at": "2026-12-03T17:41:18.762Z",
+   "seconds": 631,
+   "products": 204,
+   "gone": [
+    "grove-collective-promo",
+    "4pc-mini-airtight-storage-container-set-gwp"
+   ],
+   "failed": [],
+   "sitemapProducts": 206
+  },
+  {
+   "date": "2026-12-03",
    "at": "2026-12-03T13:39:22.564Z",
    "seconds": 610,
    "products": 204,
@@ -243,8 +255,8 @@
  ],
  "lastRun": {
   "date": "2026-12-03",
-  "at": "2026-12-03T13:39:22.564Z",
-  "seconds": 610,
+  "at": "2026-12-03T17:41:18.762Z",
+  "seconds": 631,
   "products": 204,
   "gone": [
    "grove-collective-promo",

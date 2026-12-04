@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03",
+ "updatedAt": "2026-12-04",
  "current": {
   "holidayEnabled": true,
   "tierPricing": {
@@ -574,63 +574,63 @@
     "group": "control"
    },
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "kind": "banner",
    "key": "banner:carts $725*+ receive a free mini glass airtight set",
    "title": "Carts $725*+ receive a FREE Mini Glass Airtight Set",
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "kind": "banner",
    "key": "banner:25% off + free mini glass airtight set",
    "title": "25% Off + Free Mini Glass Airtight Set",
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "kind": "banner",
    "key": "banner:save up to 25% off + unlock a free mini glass airtight set",
    "title": "Save up to 25% off + unlock a Free Mini Glass Airtight Set",
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "kind": "banner",
    "key": "banner:limited time | save 47% on our best-selling cookware sets | shop now →",
    "title": "LIMITED TIME | Save 47% on Our Best-Selling Cookware Sets | Shop Now →",
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "kind": "banner",
    "key": "banner:47% off",
    "title": "47% off",
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "kind": "banner",
    "key": "banner:43% off",
    "title": "43% off",
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "kind": "banner",
    "key": "banner:45% off",
    "title": "45% off",
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "kind": "banner",
    "key": "banner:48% off",
    "title": "48% off",
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "kind": "tiers",
@@ -653,7 +653,7 @@
     ]
    },
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "kind": "tier-price",
@@ -667,7 +667,7 @@
     ]
    },
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "kind": "tier-price",
@@ -681,7 +681,7 @@
     ]
    },
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "kind": "tier-price",
@@ -695,7 +695,7 @@
     ]
    },
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "kind": "tier-price",
@@ -709,7 +709,7 @@
     ]
    },
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "kind": "tier-price",
@@ -723,7 +723,7 @@
     ]
    },
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "kind": "tier-price",
@@ -737,7 +737,7 @@
     ]
    },
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "kind": "tier-price",
@@ -751,7 +751,7 @@
     ]
    },
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "kind": "tier-price",
@@ -765,7 +765,7 @@
     ]
    },
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "kind": "tier-price",
@@ -779,7 +779,7 @@
     ]
    },
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "kind": "tier-price",
@@ -793,7 +793,7 @@
     ]
    },
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "kind": "tier-price",
@@ -807,7 +807,7 @@
     ]
    },
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "kind": "tier-price",
@@ -821,7 +821,7 @@
     ]
    },
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "kind": "gift",
@@ -835,7 +835,7 @@
     "group": "flat20"
    },
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "kind": "shipping",
@@ -845,21 +845,21 @@
     "threshold": 90
    },
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "kind": "banner",
    "key": "banner:congrats! free enameled cast iron dutch oven* has been added to your cart!",
    "title": "Congrats! FREE Enameled Cast Iron Dutch Oven* has been added to your cart!",
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "kind": "banner",
    "key": "banner:our biggest sale of the year",
    "title": "Our Biggest Sale of the Year",
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "kind": "add-on",
@@ -873,7 +873,7 @@
     "label": "Utensil Holder"
    },
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "kind": "add-on",
@@ -887,7 +887,7 @@
     "label": "Utensil Holder"
    },
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "kind": "add-on",
@@ -901,7 +901,7 @@
     "label": "Utensil Holder"
    },
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "kind": "gift",

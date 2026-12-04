@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03",
+ "updatedAt": "2026-12-04",
  "bundles": {
   "cookware-sets": {
    "handle": "cookware-sets",
@@ -221,12 +221,12 @@
      "variants": [
       {
        "id": "42525914595410",
-       "color": "cream",
+       "color": null,
        "handle": "cookware-set-pan-organizers"
       },
       {
        "id": "42525914628178",
-       "color": "charcoal",
+       "color": null,
        "handle": "cookware-set-pan-organizers"
       }
      ]
@@ -1300,12 +1300,12 @@
      "variants": [
       {
        "id": "42525914857554",
-       "color": "cream",
+       "color": null,
        "handle": "minis-duo-pan-and-lid-organizer"
       },
       {
        "id": "42525914890322",
-       "color": "charcoal",
+       "color": null,
        "handle": "minis-duo-pan-and-lid-organizer"
       }
      ]
@@ -2192,12 +2192,12 @@
      "variants": [
       {
        "id": "42525914628178",
-       "color": "charcoal",
+       "color": null,
        "handle": "cookware-set-pan-organizers"
       },
       {
        "id": "42525914595410",
-       "color": "cream",
+       "color": null,
        "handle": "cookware-set-pan-organizers"
       }
      ]
@@ -2274,12 +2274,12 @@
      "variants": [
       {
        "id": "42525914890322",
-       "color": "charcoal",
+       "color": null,
        "handle": "minis-duo-pan-and-lid-organizer"
       },
       {
        "id": "42525914857554",
-       "color": "cream",
+       "color": null,
        "handle": "minis-duo-pan-and-lid-organizer"
       }
      ]
@@ -3136,12 +3136,12 @@
      "variants": [
       {
        "id": "42525914595410",
-       "color": "cream",
+       "color": null,
        "handle": "cookware-set-pan-organizers"
       },
       {
        "id": "42525914628178",
-       "color": "charcoal",
+       "color": null,
        "handle": "cookware-set-pan-organizers"
       }
      ]
@@ -3157,12 +3157,12 @@
      "variants": [
       {
        "id": "42525914857554",
-       "color": "cream",
+       "color": null,
        "handle": "minis-duo-pan-and-lid-organizer"
       },
       {
        "id": "42525914890322",
-       "color": "charcoal",
+       "color": null,
        "handle": "minis-duo-pan-and-lid-organizer"
       }
      ]
@@ -3271,12 +3271,12 @@
      "variants": [
       {
        "id": "42525914628178",
-       "color": "charcoal",
+       "color": null,
        "handle": "cookware-set-pan-organizers"
       },
       {
        "id": "42525914595410",
-       "color": "cream",
+       "color": null,
        "handle": "cookware-set-pan-organizers"
       }
      ]
@@ -3345,12 +3345,12 @@
      "variants": [
       {
        "id": "42525914890322",
-       "color": "charcoal",
+       "color": null,
        "handle": "minis-duo-pan-and-lid-organizer"
       },
       {
        "id": "42525914857554",
-       "color": "cream",
+       "color": null,
        "handle": "minis-duo-pan-and-lid-organizer"
       }
      ]
@@ -3870,12 +3870,12 @@
      "variants": [
       {
        "id": "42525914595410",
-       "color": "cream",
+       "color": null,
        "handle": "cookware-set-pan-organizers"
       },
       {
        "id": "42525914628178",
-       "color": "charcoal",
+       "color": null,
        "handle": "cookware-set-pan-organizers"
       }
      ]
@@ -4459,12 +4459,12 @@
      "variants": [
       {
        "id": "42525914857554",
-       "color": "cream",
+       "color": null,
        "handle": "minis-duo-pan-and-lid-organizer"
       },
       {
        "id": "42525914890322",
-       "color": "charcoal",
+       "color": null,
        "handle": "minis-duo-pan-and-lid-organizer"
       }
      ]
@@ -4998,12 +4998,12 @@
      "variants": [
       {
        "id": "42525914595410",
-       "color": "cream",
+       "color": null,
        "handle": "cookware-set-pan-organizers"
       },
       {
        "id": "42525914628178",
-       "color": "charcoal",
+       "color": null,
        "handle": "cookware-set-pan-organizers"
       }
      ]
@@ -5019,12 +5019,12 @@
      "variants": [
       {
        "id": "42525914857554",
-       "color": "cream",
+       "color": null,
        "handle": "minis-duo-pan-and-lid-organizer"
       },
       {
        "id": "42525914890322",
-       "color": "charcoal",
+       "color": null,
        "handle": "minis-duo-pan-and-lid-organizer"
       }
      ]
@@ -5289,12 +5289,12 @@
      "variants": [
       {
        "id": "42525914595410",
-       "color": "cream",
+       "color": null,
        "handle": "cookware-set-pan-organizers"
       },
       {
        "id": "42525914628178",
-       "color": "charcoal",
+       "color": null,
        "handle": "cookware-set-pan-organizers"
       }
      ]
@@ -7392,12 +7392,12 @@
      "variants": [
       {
        "id": "42525914595410",
-       "color": "cream",
+       "color": null,
        "handle": "cookware-set-pan-organizers"
       },
       {
        "id": "42525914628178",
-       "color": "charcoal",
+       "color": null,
        "handle": "cookware-set-pan-organizers"
       }
      ]
@@ -7413,12 +7413,12 @@
      "variants": [
       {
        "id": "42525914857554",
-       "color": "cream",
+       "color": null,
        "handle": "minis-duo-pan-and-lid-organizer"
       },
       {
        "id": "42525914890322",
-       "color": "charcoal",
+       "color": null,
        "handle": "minis-duo-pan-and-lid-organizer"
       }
      ]
@@ -7699,12 +7699,12 @@
      "variants": [
       {
        "id": "42525914595410",
-       "color": "cream",
+       "color": null,
        "handle": "cookware-set-pan-organizers"
       },
       {
        "id": "42525914628178",
-       "color": "charcoal",
+       "color": null,
        "handle": "cookware-set-pan-organizers"
       }
      ]
@@ -11639,12 +11639,12 @@
      "variants": [
       {
        "id": "42525914595410",
-       "color": "cream",
+       "color": null,
        "handle": "cookware-set-pan-organizers"
       },
       {
        "id": "42525914628178",
-       "color": "charcoal",
+       "color": null,
        "handle": "cookware-set-pan-organizers"
       }
      ]
@@ -11783,12 +11783,12 @@
      "variants": [
       {
        "id": "42525914857554",
-       "color": "cream",
+       "color": null,
        "handle": "minis-duo-pan-and-lid-organizer"
       },
       {
        "id": "42525914890322",
-       "color": "charcoal",
+       "color": null,
        "handle": "minis-duo-pan-and-lid-organizer"
       }
      ]
@@ -13519,12 +13519,12 @@
      "variants": [
       {
        "id": "42525914595410",
-       "color": "cream",
+       "color": null,
        "handle": "cookware-set-pan-organizers"
       },
       {
        "id": "42525914628178",
-       "color": "charcoal",
+       "color": null,
        "handle": "cookware-set-pan-organizers"
       }
      ]
@@ -15987,12 +15987,12 @@
      "variants": [
       {
        "id": "42525914595410",
-       "color": "cream",
+       "color": null,
        "handle": "cookware-set-pan-organizers"
       },
       {
        "id": "42525914628178",
-       "color": "charcoal",
+       "color": null,
        "handle": "cookware-set-pan-organizers"
       }
      ]
@@ -18407,12 +18407,12 @@
      "variants": [
       {
        "id": "42525914595410",
-       "color": "cream",
+       "color": null,
        "handle": "cookware-set-pan-organizers"
       },
       {
        "id": "42525914628178",
-       "color": "charcoal",
+       "color": null,
        "handle": "cookware-set-pan-organizers"
       }
      ]

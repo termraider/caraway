@@ -527,6 +527,10 @@
   "cartDiscounts": "{\"enabled\":false}",
   "promoText": [
    "LIMITED TIME | Save 47% on Our Best-Selling Cookware Sets | Shop Now →",
+   "47% off",
+   "48% off",
+   "45% off",
+   "43% off",
    "Carts $725*+ receive a FREE Mini Glass Airtight Set",
    "25% Off + Free Mini Glass Airtight Set",
    "Congrats! FREE Enameled Cast Iron Dutch Oven* has been added to your cart!",
@@ -598,6 +602,34 @@
    "key": "banner:limited time | save 47% on our best-selling cookware sets | shop now →",
    "title": "LIMITED TIME | Save 47% on Our Best-Selling Cookware Sets | Shop Now →",
    "firstSeen": "2026-11-27",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "kind": "banner",
+   "key": "banner:47% off",
+   "title": "47% off",
+   "firstSeen": "2026-11-26",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "kind": "banner",
+   "key": "banner:43% off",
+   "title": "43% off",
+   "firstSeen": "2026-11-26",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "kind": "banner",
+   "key": "banner:45% off",
+   "title": "45% off",
+   "firstSeen": "2026-11-26",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "kind": "banner",
+   "key": "banner:48% off",
+   "title": "48% off",
+   "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-07"
   },
   {
@@ -870,34 +902,6 @@
    },
    "firstSeen": "2026-11-24",
    "lastSeen": "2026-12-07"
-  },
-  {
-   "kind": "banner",
-   "key": "banner:47% off",
-   "title": "47% off",
-   "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-06"
-  },
-  {
-   "kind": "banner",
-   "key": "banner:43% off",
-   "title": "43% off",
-   "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-06"
-  },
-  {
-   "kind": "banner",
-   "key": "banner:45% off",
-   "title": "45% off",
-   "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-06"
-  },
-  {
-   "kind": "banner",
-   "key": "banner:48% off",
-   "title": "48% off",
-   "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-06"
   },
   {
    "kind": "gift",

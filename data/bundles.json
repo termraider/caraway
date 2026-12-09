@@ -412,11 +412,6 @@
        "handle": "rectangle-pan"
       },
       {
-       "id": "39866602979410",
-       "color": "slate",
-       "handle": "rectangle-pan"
-      },
-      {
        "id": "40363308318802",
        "color": "black",
        "handle": "rectangle-pan"
@@ -519,11 +514,6 @@
        "handle": "square-pan"
       },
       {
-       "id": "39866603208786",
-       "color": "slate",
-       "handle": "square-pan"
-      },
-      {
        "id": "39866603241554",
        "color": "perracotta",
        "handle": "square-pan"
@@ -575,11 +565,6 @@
        "handle": "loaf-pan"
       },
       {
-       "id": "39866602520658",
-       "color": "slate",
-       "handle": "loaf-pan"
-      },
-      {
        "id": "39866602553426",
        "color": "perracotta",
        "handle": "loaf-pan"
@@ -628,11 +613,6 @@
       {
        "id": "39866602225746",
        "color": "navy",
-       "handle": "circle-pan"
-      },
-      {
-       "id": "39866602258514",
-       "color": "slate",
        "handle": "circle-pan"
       },
       {
@@ -862,11 +842,6 @@
       {
        "id": "39866602913874",
        "color": "marigold",
-       "handle": "rectangle-pan"
-      },
-      {
-       "id": "39866602979410",
-       "color": "slate",
        "handle": "rectangle-pan"
       },
       {
@@ -4053,11 +4028,6 @@
        "handle": "rectangle-pan"
       },
       {
-       "id": "39866602979410",
-       "color": "slate",
-       "handle": "rectangle-pan"
-      },
-      {
        "id": "40363308318802",
        "color": "black",
        "handle": "rectangle-pan"
@@ -4160,11 +4130,6 @@
        "handle": "square-pan"
       },
       {
-       "id": "39866603208786",
-       "color": "slate",
-       "handle": "square-pan"
-      },
-      {
        "id": "39866603241554",
        "color": "perracotta",
        "handle": "square-pan"
@@ -4216,11 +4181,6 @@
        "handle": "loaf-pan"
       },
       {
-       "id": "39866602520658",
-       "color": "slate",
-       "handle": "loaf-pan"
-      },
-      {
        "id": "39866602553426",
        "color": "perracotta",
        "handle": "loaf-pan"
@@ -4269,11 +4229,6 @@
       {
        "id": "39866602225746",
        "color": "navy",
-       "handle": "circle-pan"
-      },
-      {
-       "id": "39866602258514",
-       "color": "slate",
        "handle": "circle-pan"
       },
       {
@@ -5472,11 +5427,6 @@
        "handle": "rectangle-pan"
       },
       {
-       "id": "39866602979410",
-       "color": "slate",
-       "handle": "rectangle-pan"
-      },
-      {
        "id": "40363308318802",
        "color": "black",
        "handle": "rectangle-pan"
@@ -5579,11 +5529,6 @@
        "handle": "square-pan"
       },
       {
-       "id": "39866603208786",
-       "color": "slate",
-       "handle": "square-pan"
-      },
-      {
        "id": "39866603241554",
        "color": "perracotta",
        "handle": "square-pan"
@@ -5635,11 +5580,6 @@
        "handle": "loaf-pan"
       },
       {
-       "id": "39866602520658",
-       "color": "slate",
-       "handle": "loaf-pan"
-      },
-      {
        "id": "39866602553426",
        "color": "perracotta",
        "handle": "loaf-pan"
@@ -5688,11 +5628,6 @@
       {
        "id": "39866602225746",
        "color": "navy",
-       "handle": "circle-pan"
-      },
-      {
-       "id": "39866602258514",
-       "color": "slate",
        "handle": "circle-pan"
       },
       {
@@ -8204,11 +8139,6 @@
        "handle": "small-baking-sheet"
       },
       {
-       "id": "41311132155986",
-       "color": "slate",
-       "handle": "small-baking-sheet"
-      },
-      {
        "id": "41311132188754",
        "color": "black",
        "handle": "small-baking-sheet"
@@ -8520,11 +8450,6 @@
       {
        "id": "39866602913874",
        "color": "marigold",
-       "handle": "rectangle-pan"
-      },
-      {
-       "id": "39866602979410",
-       "color": "slate",
        "handle": "rectangle-pan"
       },
       {
@@ -9136,11 +9061,6 @@
        "handle": "small-baking-sheet"
       },
       {
-       "id": "41311132155986",
-       "color": "slate",
-       "handle": "small-baking-sheet"
-      },
-      {
        "id": "41311132188754",
        "color": "black",
        "handle": "small-baking-sheet"
@@ -9197,11 +9117,6 @@
       {
        "id": "41311132123218",
        "color": "marigold",
-       "handle": "small-baking-sheet"
-      },
-      {
-       "id": "41311132155986",
-       "color": "slate",
        "handle": "small-baking-sheet"
       },
       {
@@ -12694,11 +12609,6 @@
        "handle": "24-cup-mini-muffin-pan"
       },
       {
-       "id": "42248968339538",
-       "color": null,
-       "handle": "24-cup-mini-muffin-pan"
-      },
-      {
        "id": "42248968372306",
        "color": null,
        "handle": "24-cup-mini-muffin-pan"
@@ -12806,11 +12716,6 @@
        "handle": "pizza-pan"
       },
       {
-       "id": "42248969519186",
-       "color": null,
-       "handle": "pizza-pan"
-      },
-      {
        "id": "42248969551954",
        "color": null,
        "handle": "pizza-pan"
@@ -12858,11 +12763,6 @@
       },
       {
        "id": "42248968601682",
-       "color": null,
-       "handle": "fluted-cake-pan"
-      },
-      {
-       "id": "42248968634450",
        "color": null,
        "handle": "fluted-cake-pan"
       },
@@ -13055,11 +12955,6 @@
       {
        "id": "41311132123218",
        "color": "marigold",
-       "handle": "small-baking-sheet"
-      },
-      {
-       "id": "41311132155986",
-       "color": "slate",
        "handle": "small-baking-sheet"
       },
       {
@@ -13702,11 +13597,6 @@
        "handle": "rectangle-pan"
       },
       {
-       "id": "39866602979410",
-       "color": "slate",
-       "handle": "rectangle-pan"
-      },
-      {
        "id": "40363308318802",
        "color": "black",
        "handle": "rectangle-pan"
@@ -13809,11 +13699,6 @@
        "handle": "square-pan"
       },
       {
-       "id": "39866603208786",
-       "color": "slate",
-       "handle": "square-pan"
-      },
-      {
        "id": "39866603241554",
        "color": "perracotta",
        "handle": "square-pan"
@@ -13865,11 +13750,6 @@
        "handle": "loaf-pan"
       },
       {
-       "id": "39866602520658",
-       "color": "slate",
-       "handle": "loaf-pan"
-      },
-      {
        "id": "39866602553426",
        "color": "perracotta",
        "handle": "loaf-pan"
@@ -13918,11 +13798,6 @@
       {
        "id": "39866602225746",
        "color": "navy",
-       "handle": "circle-pan"
-      },
-      {
-       "id": "39866602258514",
-       "color": "slate",
        "handle": "circle-pan"
       },
       {
@@ -14847,11 +14722,6 @@
        "handle": "rectangle-pan"
       },
       {
-       "id": "39866602979410",
-       "color": "slate",
-       "handle": "rectangle-pan"
-      },
-      {
        "id": "40363308318802",
        "color": "black",
        "handle": "rectangle-pan"
@@ -14954,11 +14824,6 @@
        "handle": "square-pan"
       },
       {
-       "id": "39866603208786",
-       "color": "slate",
-       "handle": "square-pan"
-      },
-      {
        "id": "39866603241554",
        "color": "perracotta",
        "handle": "square-pan"
@@ -15010,11 +14875,6 @@
        "handle": "loaf-pan"
       },
       {
-       "id": "39866602520658",
-       "color": "slate",
-       "handle": "loaf-pan"
-      },
-      {
        "id": "39866602553426",
        "color": "perracotta",
        "handle": "loaf-pan"
@@ -15063,11 +14923,6 @@
       {
        "id": "39866602225746",
        "color": "navy",
-       "handle": "circle-pan"
-      },
-      {
-       "id": "39866602258514",
-       "color": "slate",
        "handle": "circle-pan"
       },
       {
@@ -15703,11 +15558,6 @@
       {
        "id": "41311132123218",
        "color": "marigold",
-       "handle": "small-baking-sheet"
-      },
-      {
-       "id": "41311132155986",
-       "color": "slate",
        "handle": "small-baking-sheet"
       },
       {
@@ -16507,11 +16357,6 @@
        "handle": "rectangle-pan"
       },
       {
-       "id": "39866602979410",
-       "color": "slate",
-       "handle": "rectangle-pan"
-      },
-      {
        "id": "40363308318802",
        "color": "black",
        "handle": "rectangle-pan"
@@ -16614,11 +16459,6 @@
        "handle": "square-pan"
       },
       {
-       "id": "39866603208786",
-       "color": "slate",
-       "handle": "square-pan"
-      },
-      {
        "id": "39866603241554",
        "color": "perracotta",
        "handle": "square-pan"
@@ -16670,11 +16510,6 @@
        "handle": "loaf-pan"
       },
       {
-       "id": "39866602520658",
-       "color": "slate",
-       "handle": "loaf-pan"
-      },
-      {
        "id": "39866602553426",
        "color": "perracotta",
        "handle": "loaf-pan"
@@ -16723,11 +16558,6 @@
       {
        "id": "39866602225746",
        "color": "navy",
-       "handle": "circle-pan"
-      },
-      {
-       "id": "39866602258514",
-       "color": "slate",
        "handle": "circle-pan"
       },
       {
@@ -16844,11 +16674,6 @@
        "handle": "pizza-pan"
       },
       {
-       "id": "42248969519186",
-       "color": "slate",
-       "handle": "pizza-pan"
-      },
-      {
        "id": "42248969551954",
        "color": "gray",
        "handle": "pizza-pan"
@@ -16897,11 +16722,6 @@
       {
        "id": "42248968601682",
        "color": "navy",
-       "handle": "fluted-cake-pan"
-      },
-      {
-       "id": "42248968634450",
-       "color": "slate",
        "handle": "fluted-cake-pan"
       },
       {
@@ -17012,11 +16832,6 @@
        "handle": "24-cup-mini-muffin-pan"
       },
       {
-       "id": "42248968339538",
-       "color": "slate",
-       "handle": "24-cup-mini-muffin-pan"
-      },
-      {
        "id": "42248968372306",
        "color": "gray",
        "handle": "24-cup-mini-muffin-pan"
@@ -17085,11 +16900,6 @@
       {
        "id": "41311132123218",
        "color": "marigold",
-       "handle": "small-baking-sheet"
-      },
-      {
-       "id": "41311132155986",
-       "color": "slate",
        "handle": "small-baking-sheet"
       },
       {

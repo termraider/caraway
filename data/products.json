@@ -79,7 +79,7 @@
     "🔥 SELLING FAST"
    ],
    "rating": 4.7,
-   "reviews": 87625,
+   "reviews": 87639,
    "options": [
     {
      "name": "Color",
@@ -877,7 +877,7 @@
     "🎁 Top Gift"
    ],
    "rating": 4.7,
-   "reviews": 69142,
+   "reviews": 69151,
    "options": [
     {
      "name": "Value",
@@ -2285,7 +2285,7 @@
     "🎁 Top Gift"
    ],
    "rating": 4.8,
-   "reviews": 28592,
+   "reviews": 28595,
    "options": [
     {
      "name": "Color",
@@ -2725,7 +2725,7 @@
     "⭐ Top Rated"
    ],
    "rating": 4.8,
-   "reviews": 7395,
+   "reviews": 7397,
    "options": [
     {
      "name": "Color",
@@ -3580,7 +3580,7 @@
     "💖 Most Loved"
    ],
    "rating": 4.9,
-   "reviews": 3043,
+   "reviews": 3045,
    "options": [
     {
      "name": "Color",
@@ -4034,7 +4034,7 @@
     "💖 Most Loved"
    ],
    "rating": 4.8,
-   "reviews": 21319,
+   "reviews": 21322,
    "options": [
     {
      "name": "Color",
@@ -4575,13 +4575,6 @@
        "price": 65
       },
       {
-       "id": "39866602979410",
-       "color": "slate",
-       "edition": "standard",
-       "label": "Rectangle Pan – Slate",
-       "price": 65
-      },
-      {
        "id": "40363308318802",
        "color": "black",
        "edition": "iconics",
@@ -4714,13 +4707,6 @@
        "price": 45
       },
       {
-       "id": "39866603208786",
-       "color": "slate",
-       "edition": "standard",
-       "label": "Square Pan – Slate",
-       "price": 45
-      },
-      {
        "id": "39866603241554",
        "color": "perracotta",
        "edition": "standard",
@@ -4787,13 +4773,6 @@
        "price": 45
       },
       {
-       "id": "39866602520658",
-       "color": "slate",
-       "edition": "standard",
-       "label": "Loaf Pan – Slate",
-       "price": 45
-      },
-      {
        "id": "39866602553426",
        "color": "perracotta",
        "edition": "standard",
@@ -4857,13 +4836,6 @@
        "color": "navy",
        "edition": "standard",
        "label": "Circle Pan – Navy",
-       "price": 45
-      },
-      {
-       "id": "39866602258514",
-       "color": "slate",
-       "edition": "standard",
-       "label": "Circle Pan – Slate",
        "price": 45
       },
       {
@@ -5056,7 +5028,7 @@
     "🔥 SELLING FAST"
    ],
    "rating": 4.8,
-   "reviews": 12478,
+   "reviews": 12480,
    "options": [
     {
      "name": "Color",
@@ -5558,13 +5530,6 @@
        "price": 65
       },
       {
-       "id": "39866602979410",
-       "color": "slate",
-       "edition": "standard",
-       "label": "Rectangle Pan – Slate",
-       "price": 65
-      },
-      {
        "id": "40363308318802",
        "color": "black",
        "edition": "iconics",
@@ -5791,7 +5756,7 @@
     "🔥 SELLING FAST"
    ],
    "rating": 4.8,
-   "reviews": 3318,
+   "reviews": 3319,
    "options": [
     {
      "name": "Color",
@@ -6698,7 +6663,7 @@
     "Best Seller"
    ],
    "rating": 4.8,
-   "reviews": 8281,
+   "reviews": 8283,
    "options": [
     {
      "name": "Color",
@@ -7670,13 +7635,6 @@
        "price": 45
       },
       {
-       "id": "39866602258514",
-       "color": "slate",
-       "edition": "standard",
-       "label": "Circle Pan – Slate",
-       "price": 45
-      },
-      {
        "id": "39866602291282",
        "color": "perracotta",
        "edition": "standard",
@@ -7798,7 +7756,7 @@
     "Best Seller"
    ],
    "rating": 4.8,
-   "reviews": 3988,
+   "reviews": 3989,
    "options": [
     {
      "name": "Color",
@@ -8337,7 +8295,6 @@
       "Gray",
       "Marigold",
       "Navy",
-      "Slate",
       "Perracotta",
       "White",
       "Black"
@@ -8478,7 +8435,7 @@
      "byline": null,
      "image": "https://cdn.shopify.com/s/files/1/0258/6273/3906/files/circle-pan_slate_hero.jpg?v=1785830404",
      "badges": [],
-     "live": true,
+     "live": false,
      "firstSeen": "2026-11-24",
      "lastSeen": "2026-12-08",
      "swatch": "https://cdn.shopify.com/s/files/1/0258/6273/3906/files/bakeware_-_color_-_slate.png?v=1785880542"
@@ -8944,7 +8901,6 @@
       "Gray",
       "Marigold",
       "Navy",
-      "Slate",
       "Perracotta",
       "White",
       "Black"
@@ -9085,7 +9041,7 @@
      "byline": null,
      "image": "https://cdn.shopify.com/s/files/1/0258/6273/3906/files/loaf-pan_slate_hero.jpg?v=1785830408",
      "badges": [],
-     "live": true,
+     "live": false,
      "firstSeen": "2026-11-24",
      "lastSeen": "2026-12-08",
      "swatch": "https://cdn.shopify.com/s/files/1/0258/6273/3906/files/bakeware_-_color_-_slate.png?v=1785880542"
@@ -9815,7 +9771,6 @@
       "Sage",
       "Perracotta",
       "Marigold",
-      "Slate",
       "Black",
       "White"
      ]
@@ -9978,7 +9933,7 @@
      "byline": null,
      "image": "https://cdn.shopify.com/s/files/1/0258/6273/3906/files/rectangle-pan_slate_hero.jpg?v=1784589707",
      "badges": [],
-     "live": true,
+     "live": false,
      "firstSeen": "2026-11-24",
      "lastSeen": "2026-12-08",
      "swatch": "https://cdn.shopify.com/s/files/1/0258/6273/3906/files/bakeware_-_color_-_slate.png?v=1785880542"
@@ -10245,7 +10200,6 @@
       "Gray",
       "Marigold",
       "Navy",
-      "Slate",
       "Perracotta",
       "White",
       "Black"
@@ -10386,7 +10340,7 @@
      "byline": null,
      "image": "https://cdn.shopify.com/s/files/1/0258/6273/3906/files/square-pan_slate_hero.jpg?v=1785830382",
      "badges": [],
-     "live": true,
+     "live": false,
      "firstSeen": "2026-11-24",
      "lastSeen": "2026-12-08",
      "swatch": "https://cdn.shopify.com/s/files/1/0258/6273/3906/files/bakeware_-_color_-_slate.png?v=1785880542"
@@ -10672,7 +10626,7 @@
     "⚡ Trending"
    ],
    "rating": 4.6,
-   "reviews": 2048,
+   "reviews": 2049,
    "options": [
     {
      "name": "Color",
@@ -11110,7 +11064,7 @@
     "⭐ Top Rated"
    ],
    "rating": 4.9,
-   "reviews": 1082,
+   "reviews": 1083,
    "options": [
     {
      "name": "Color",
@@ -11540,7 +11494,7 @@
     "Limited Stock"
    ],
    "rating": 4.8,
-   "reviews": 28592,
+   "reviews": 28595,
    "options": [
     {
      "name": "Color",
@@ -11996,7 +11950,7 @@
     "Mini Size"
    ],
    "rating": 4.8,
-   "reviews": 21254,
+   "reviews": 21258,
    "options": [
     {
      "name": "Color",
@@ -12588,7 +12542,7 @@
     "🎁 Top Gift"
    ],
    "rating": 4.7,
-   "reviews": 8438,
+   "reviews": 8440,
    "options": [
     {
      "name": "Color",
@@ -13761,7 +13715,7 @@
     "Best Seller"
    ],
    "rating": 4.7,
-   "reviews": 785,
+   "reviews": 786,
    "options": [
     {
      "name": "Color",
@@ -14082,7 +14036,7 @@
     "Perfect Add-on"
    ],
    "rating": 4.7,
-   "reviews": 544,
+   "reviews": 545,
    "options": [
     {
      "name": "Color",
@@ -15378,7 +15332,7 @@
     "💖 Most Loved"
    ],
    "rating": 4.7,
-   "reviews": 6750,
+   "reviews": 6753,
    "options": [
     {
      "name": "Color",
@@ -15925,7 +15879,7 @@
     "Best Seller"
    ],
    "rating": 4.7,
-   "reviews": 4582,
+   "reviews": 4584,
    "options": [
     {
      "name": "Color",
@@ -19794,7 +19748,7 @@
     "Lifetime Warranty"
    ],
    "rating": 4.7,
-   "reviews": 583,
+   "reviews": 584,
    "options": [
     {
      "name": "Material",
@@ -22150,7 +22104,7 @@
     "💖 Most Loved"
    ],
    "rating": 4.7,
-   "reviews": 4925,
+   "reviews": 4927,
    "options": [
     {
      "name": "Material",
@@ -22358,7 +22312,7 @@
     "⚡ Trending"
    ],
    "rating": 4.8,
-   "reviews": 6480,
+   "reviews": 6484,
    "options": [
     {
      "name": "Color",
@@ -23606,7 +23560,7 @@
     "🔥 SELLING FAST"
    ],
    "rating": 4.8,
-   "reviews": 1300,
+   "reviews": 1301,
    "options": [
     {
      "name": "Color",
@@ -24031,7 +23985,7 @@
     "Best Seller"
    ],
    "rating": 4.7,
-   "reviews": 749,
+   "reviews": 750,
    "options": [
     {
      "name": "Color",
@@ -26584,7 +26538,7 @@
     "Lifetime Warranty"
    ],
    "rating": 4.9,
-   "reviews": 263,
+   "reviews": 264,
    "options": [
     {
      "name": "Color",
@@ -26926,7 +26880,7 @@
     "Best Seller"
    ],
    "rating": 4.8,
-   "reviews": 110734,
+   "reviews": 110752,
    "options": [
     {
      "name": "Color",
@@ -28139,7 +28093,7 @@
     "🔥 SELLING FAST"
    ],
    "rating": 4.8,
-   "reviews": 35994,
+   "reviews": 35999,
    "options": [
     {
      "name": "Color",
@@ -28774,7 +28728,7 @@
     "🔥 SELLING FAST"
    ],
    "rating": 4.7,
-   "reviews": 2265,
+   "reviews": 2267,
    "options": [
     {
      "name": "Color",
@@ -29257,7 +29211,7 @@
     "⚡ Trending"
    ],
    "rating": 4.8,
-   "reviews": 53769,
+   "reviews": 53780,
    "options": [
     {
      "name": "Color",
@@ -30059,13 +30013,6 @@
        "price": 65
       },
       {
-       "id": "39866602979410",
-       "color": "slate",
-       "edition": "standard",
-       "label": "Rectangle Pan – Slate",
-       "price": 65
-      },
-      {
        "id": "40363308318802",
        "color": "black",
        "edition": "iconics",
@@ -30198,13 +30145,6 @@
        "price": 45
       },
       {
-       "id": "39866603208786",
-       "color": "slate",
-       "edition": "standard",
-       "label": "Square Pan – Slate",
-       "price": 45
-      },
-      {
        "id": "39866603241554",
        "color": "perracotta",
        "edition": "standard",
@@ -30271,13 +30211,6 @@
        "price": 45
       },
       {
-       "id": "39866602520658",
-       "color": "slate",
-       "edition": "standard",
-       "label": "Loaf Pan – Slate",
-       "price": 45
-      },
-      {
        "id": "39866602553426",
        "color": "perracotta",
        "edition": "standard",
@@ -30341,13 +30274,6 @@
        "color": "navy",
        "edition": "standard",
        "label": "Circle Pan – Navy",
-       "price": 45
-      },
-      {
-       "id": "39866602258514",
-       "color": "slate",
-       "edition": "standard",
-       "label": "Circle Pan – Slate",
        "price": 45
       },
       {
@@ -30712,7 +30638,7 @@
     "Bundle & Save"
    ],
    "rating": 4.8,
-   "reviews": 117279,
+   "reviews": 117301,
    "options": [
     {
      "name": "Color",
@@ -31867,7 +31793,7 @@
     "Bundle & Save"
    ],
    "rating": 4.8,
-   "reviews": 85697,
+   "reviews": 85712,
    "options": [
     {
      "name": "Color",
@@ -32669,13 +32595,6 @@
        "price": 65
       },
       {
-       "id": "39866602979410",
-       "color": "slate",
-       "edition": "standard",
-       "label": "Rectangle Pan – Slate",
-       "price": 65
-      },
-      {
        "id": "40363308318802",
        "color": "black",
        "edition": "iconics",
@@ -32808,13 +32727,6 @@
        "price": 45
       },
       {
-       "id": "39866603208786",
-       "color": "slate",
-       "edition": "standard",
-       "label": "Square Pan – Slate",
-       "price": 45
-      },
-      {
        "id": "39866603241554",
        "color": "perracotta",
        "edition": "standard",
@@ -32881,13 +32793,6 @@
        "price": 45
       },
       {
-       "id": "39866602520658",
-       "color": "slate",
-       "edition": "standard",
-       "label": "Loaf Pan – Slate",
-       "price": 45
-      },
-      {
        "id": "39866602553426",
        "color": "perracotta",
        "edition": "standard",
@@ -32951,13 +32856,6 @@
        "color": "navy",
        "edition": "standard",
        "label": "Circle Pan – Navy",
-       "price": 45
-      },
-      {
-       "id": "39866602258514",
-       "color": "slate",
-       "edition": "standard",
-       "label": "Circle Pan – Slate",
        "price": 45
       },
       {
@@ -33167,7 +33065,7 @@
     "💖 Most Loved"
    ],
    "rating": 4.8,
-   "reviews": 28592,
+   "reviews": 28595,
    "options": [
     {
      "name": "Color",
@@ -33976,7 +33874,7 @@
     "⚡ Trending"
    ],
    "rating": 4.7,
-   "reviews": 10478,
+   "reviews": 10483,
    "options": [
     {
      "name": "Color",
@@ -34574,7 +34472,7 @@
     "⚡ Trending"
    ],
    "rating": 4.8,
-   "reviews": 1214,
+   "reviews": 1215,
    "options": [
     {
      "name": "Color",
@@ -35134,7 +35032,7 @@
     "Lifetime Warranty"
    ],
    "rating": 4.8,
-   "reviews": 688,
+   "reviews": 689,
    "options": [
     {
      "name": "Color",
@@ -36498,7 +36396,7 @@
     "Bundle & Save"
    ],
    "rating": 4.8,
-   "reviews": 122121,
+   "reviews": 122143,
    "options": [
     {
      "name": "Color",
@@ -37935,7 +37833,7 @@
     "Bundle & Save"
    ],
    "rating": 4.7,
-   "reviews": 92455,
+   "reviews": 92469,
    "options": [
     {
      "name": "Color",
@@ -39815,7 +39713,7 @@
     "CERAMIC COATING"
    ],
    "rating": 4.8,
-   "reviews": 1365,
+   "reviews": 1368,
    "options": [
     {
      "name": "Color",
@@ -39826,7 +39724,6 @@
       "Sage",
       "Perracotta",
       "Marigold",
-      "Slate",
       "Black",
       "White"
      ]
@@ -39989,7 +39886,7 @@
      "byline": null,
      "image": "https://cdn.shopify.com/s/files/1/0258/6273/3906/files/small-baking-sheet_slate_hero.jpg?v=1784590232",
      "badges": [],
-     "live": true,
+     "live": false,
      "firstSeen": "2026-11-24",
      "lastSeen": "2026-12-08",
      "swatch": "https://cdn.shopify.com/s/files/1/0258/6273/3906/files/bakeware_-_color_-_slate.png?v=1785880542"
@@ -42062,7 +41959,7 @@
     "🎁 Top Gift"
    ],
    "rating": 4.8,
-   "reviews": 2769,
+   "reviews": 2772,
    "options": [
     {
      "name": "Color",
@@ -42454,13 +42351,6 @@
        "color": "marigold",
        "edition": "standard",
        "label": "Small Baking Sheet – Marigold",
-       "price": 45
-      },
-      {
-       "id": "41311132155986",
-       "color": "slate",
-       "edition": "standard",
-       "label": "Small Baking Sheet – Slate",
        "price": 45
       },
       {
@@ -43618,13 +43508,6 @@
        "price": 65
       },
       {
-       "id": "39866602979410",
-       "color": "slate",
-       "edition": "standard",
-       "label": "Rectangle Pan – Slate",
-       "price": 65
-      },
-      {
        "id": "40363308318802",
        "color": "black",
        "edition": "iconics",
@@ -44384,7 +44267,7 @@
     "Best Seller"
    ],
    "rating": 4.7,
-   "reviews": 10454,
+   "reviews": 10456,
    "options": [
     {
      "name": "Color",
@@ -45048,7 +44931,7 @@
     "🔥 SELLING FAST"
    ],
    "rating": 4.8,
-   "reviews": 9653,
+   "reviews": 9658,
    "options": [
     {
      "name": "Color",
@@ -45589,13 +45472,6 @@
        "price": 45
       },
       {
-       "id": "41311132155986",
-       "color": "slate",
-       "edition": "standard",
-       "label": "Small Baking Sheet – Slate",
-       "price": 45
-      },
-      {
        "id": "41311132188754",
        "color": "black",
        "edition": "iconics",
@@ -45700,7 +45576,7 @@
     "Best Seller"
    ],
    "rating": 4.8,
-   "reviews": 1469,
+   "reviews": 1472,
    "options": [
     {
      "name": "Color",
@@ -46092,13 +45968,6 @@
        "color": "marigold",
        "edition": "standard",
        "label": "Small Baking Sheet – Marigold",
-       "price": 45
-      },
-      {
-       "id": "41311132155986",
-       "color": "slate",
-       "edition": "standard",
-       "label": "Small Baking Sheet – Slate",
        "price": 45
       },
       {
@@ -48548,7 +48417,7 @@
     "Lifetime Warranty"
    ],
    "rating": 4.8,
-   "reviews": 1488,
+   "reviews": 1489,
    "options": [
     {
      "name": "Color",
@@ -49220,8 +49089,8 @@
    "badges": [
     "Lifetime Warranty"
    ],
-   "rating": 4.8,
-   "reviews": 1844,
+   "rating": 4.7,
+   "reviews": 1845,
    "options": [
     {
      "name": "Color",
@@ -52890,7 +52759,7 @@
     "Bundle & Save"
    ],
    "rating": 4.7,
-   "reviews": 11152,
+   "reviews": 11154,
    "options": [
     {
      "name": "Color",
@@ -53610,7 +53479,7 @@
     "Best Seller"
    ],
    "rating": 4.7,
-   "reviews": 13168,
+   "reviews": 13170,
    "options": [
     {
      "name": "Color",
@@ -54440,7 +54309,7 @@
     "New"
    ],
    "rating": 4.8,
-   "reviews": 115414,
+   "reviews": 115434,
    "options": [
     {
      "name": "Color",
@@ -56680,7 +56549,7 @@
     "🔥 SELLING FAST"
    ],
    "rating": 4.7,
-   "reviews": 4491,
+   "reviews": 4493,
    "options": [
     {
      "name": "Material",
@@ -56986,7 +56855,7 @@
     "NO PLASTIC"
    ],
    "rating": 4.7,
-   "reviews": 5347,
+   "reviews": 5349,
    "options": [
     {
      "name": "Title",
@@ -57495,7 +57364,7 @@
     "Kitchen Essential"
    ],
    "rating": 4.7,
-   "reviews": 4958,
+   "reviews": 4960,
    "options": [
     {
      "name": "Color",
@@ -58759,7 +58628,7 @@
     "New"
    ],
    "rating": 4.8,
-   "reviews": 25214,
+   "reviews": 25222,
    "options": [
     {
      "name": "Title",
@@ -59185,14 +59054,13 @@
     "Best Seller"
    ],
    "rating": 4.9,
-   "reviews": 109,
+   "reviews": 110,
    "options": [
     {
      "name": "Title",
      "values": [
       "Cream",
       "Navy",
-      "Slate",
       "Gray",
       "Perracotta",
       "Sage",
@@ -59267,7 +59135,7 @@
      "byline": null,
      "image": "https://cdn.shopify.com/s/files/1/0258/6273/3906/files/24-cup-mini-muffin-pan_slate_hero.jpg?v=1784590654",
      "badges": [],
-     "live": true,
+     "live": false,
      "firstSeen": "2026-11-24",
      "lastSeen": "2026-12-08",
      "swatch": "https://cdn.shopify.com/s/files/1/0258/6273/3906/files/bakeware_-_color_-_slate.png?v=1785880542"
@@ -59612,14 +59480,13 @@
     "New"
    ],
    "rating": 4.8,
-   "reviews": 25214,
+   "reviews": 25222,
    "options": [
     {
      "name": "Title",
      "values": [
       "Cream",
       "Navy",
-      "Slate",
       "Gray",
       "Perracotta",
       "Sage",
@@ -59694,7 +59561,7 @@
      "byline": null,
      "image": "https://cdn.shopify.com/s/files/1/0258/6273/3906/files/fluted-cake-pan_slate_hero.jpg?v=1784590665",
      "badges": [],
-     "live": true,
+     "live": false,
      "firstSeen": "2026-11-24",
      "lastSeen": "2026-12-08",
      "swatch": "https://cdn.shopify.com/s/files/1/0258/6273/3906/files/bakeware_-_color_-_slate.png?v=1785880542"
@@ -60042,7 +59909,7 @@
     "🔥 SELLING FAST"
    ],
    "rating": 4.8,
-   "reviews": 25214,
+   "reviews": 25222,
    "options": [
     {
      "name": "Title",
@@ -60469,7 +60336,7 @@
     "New"
    ],
    "rating": 4.8,
-   "reviews": 25214,
+   "reviews": 25222,
    "options": [
     {
      "name": "Title",
@@ -60900,14 +60767,13 @@
     "New"
    ],
    "rating": 4.8,
-   "reviews": 25214,
+   "reviews": 25222,
    "options": [
     {
      "name": "Title",
      "values": [
       "Cream",
       "Navy",
-      "Slate",
       "Gray",
       "Perracotta",
       "Sage",
@@ -60982,7 +60848,7 @@
      "byline": null,
      "image": "https://cdn.shopify.com/s/files/1/0258/6273/3906/files/pizza-pan_slate_hero.jpg?v=1784590690",
      "badges": [],
-     "live": true,
+     "live": false,
      "firstSeen": "2026-11-24",
      "lastSeen": "2026-12-08",
      "swatch": "https://cdn.shopify.com/s/files/1/0258/6273/3906/files/bakeware_-_color_-_slate.png?v=1785880542"
@@ -62250,7 +62116,7 @@
     "New"
    ],
    "rating": 4.9,
-   "reviews": 538,
+   "reviews": 539,
    "options": [
     {
      "name": "Color",
@@ -62765,7 +62631,7 @@
     "New"
    ],
    "rating": 4.8,
-   "reviews": 9653,
+   "reviews": 9658,
    "options": [
     {
      "name": "Color",
@@ -63250,13 +63116,6 @@
        "price": 45
       },
       {
-       "id": "41311132155986",
-       "color": "slate",
-       "edition": "standard",
-       "label": "Small Baking Sheet – Slate",
-       "price": 45
-      },
-      {
        "id": "41311132188754",
        "color": "black",
        "edition": "iconics",
@@ -63425,7 +63284,7 @@
     "Best Seller"
    ],
    "rating": 4.7,
-   "reviews": 431,
+   "reviews": 432,
    "options": [
     {
      "name": "Color",
@@ -63914,7 +63773,7 @@
     "New"
    ],
    "rating": 4.9,
-   "reviews": 109,
+   "reviews": 110,
    "options": [
     {
      "name": "Color",
@@ -64371,7 +64230,7 @@
     "🔥 Limited Edition"
    ],
    "rating": 4.7,
-   "reviews": 63511,
+   "reviews": 63519,
    "options": [
     {
      "name": "Color",
@@ -64997,13 +64856,6 @@
        "price": 65
       },
       {
-       "id": "39866602979410",
-       "color": "slate",
-       "edition": "standard",
-       "label": "Rectangle Pan – Slate",
-       "price": 65
-      },
-      {
        "id": "40363308318802",
        "color": "black",
        "edition": "iconics",
@@ -65136,13 +64988,6 @@
        "price": 45
       },
       {
-       "id": "39866603208786",
-       "color": "slate",
-       "edition": "standard",
-       "label": "Square Pan – Slate",
-       "price": 45
-      },
-      {
        "id": "39866603241554",
        "color": "perracotta",
        "edition": "standard",
@@ -65209,13 +65054,6 @@
        "price": 45
       },
       {
-       "id": "39866602520658",
-       "color": "slate",
-       "edition": "standard",
-       "label": "Loaf Pan – Slate",
-       "price": 45
-      },
-      {
        "id": "39866602553426",
        "color": "perracotta",
        "edition": "standard",
@@ -65279,13 +65117,6 @@
        "color": "navy",
        "edition": "standard",
        "label": "Circle Pan – Navy",
-       "price": 45
-      },
-      {
-       "id": "39866602258514",
-       "color": "slate",
-       "edition": "standard",
-       "label": "Circle Pan – Slate",
        "price": 45
       },
       {
@@ -65748,7 +65579,7 @@
     "New"
    ],
    "rating": 4.8,
-   "reviews": 25214,
+   "reviews": 25222,
    "options": [
     {
      "name": "Color",
@@ -66224,7 +66055,7 @@
     "New"
    ],
    "rating": 4.8,
-   "reviews": 25214,
+   "reviews": 25222,
    "options": [
     {
      "name": "Title",
@@ -66356,7 +66187,7 @@
     "New"
    ],
    "rating": 4.8,
-   "reviews": 25214,
+   "reviews": 25222,
    "options": [
     {
      "name": "Title",
@@ -66488,7 +66319,7 @@
     "New"
    ],
    "rating": 4.8,
-   "reviews": 25214,
+   "reviews": 25222,
    "options": [
     {
      "name": "Title",
@@ -67244,7 +67075,7 @@
     "New"
    ],
    "rating": 4.7,
-   "reviews": 6593,
+   "reviews": 6596,
    "options": [
     {
      "name": "Color",
@@ -67808,7 +67639,7 @@
     "Bundle & Save"
    ],
    "rating": 4.8,
-   "reviews": 7407,
+   "reviews": 7408,
    "options": [
     {
      "name": "Color",
@@ -68253,13 +68084,6 @@
        "price": 65
       },
       {
-       "id": "39866602979410",
-       "color": "slate",
-       "edition": "standard",
-       "label": "Rectangle Pan – Slate",
-       "price": 65
-      },
-      {
        "id": "40363308318802",
        "color": "black",
        "edition": "iconics",
@@ -68392,13 +68216,6 @@
        "price": 45
       },
       {
-       "id": "39866603208786",
-       "color": "slate",
-       "edition": "standard",
-       "label": "Square Pan – Slate",
-       "price": 45
-      },
-      {
        "id": "39866603241554",
        "color": "perracotta",
        "edition": "standard",
@@ -68465,13 +68282,6 @@
        "price": 45
       },
       {
-       "id": "39866602520658",
-       "color": "slate",
-       "edition": "standard",
-       "label": "Loaf Pan – Slate",
-       "price": 45
-      },
-      {
        "id": "39866602553426",
        "color": "perracotta",
        "edition": "standard",
@@ -68535,13 +68345,6 @@
        "color": "navy",
        "edition": "standard",
        "label": "Circle Pan – Navy",
-       "price": 45
-      },
-      {
-       "id": "39866602258514",
-       "color": "slate",
-       "edition": "standard",
-       "label": "Circle Pan – Slate",
        "price": 45
       },
       {
@@ -71047,7 +70850,7 @@
     "New"
    ],
    "rating": 4.8,
-   "reviews": 5457,
+   "reviews": 5461,
    "options": [
     {
      "name": "Color",
@@ -71512,13 +71315,6 @@
        "color": "marigold",
        "edition": "standard",
        "label": "Small Baking Sheet – Marigold",
-       "price": 45
-      },
-      {
-       "id": "41311132155986",
-       "color": "slate",
-       "edition": "standard",
-       "label": "Small Baking Sheet – Slate",
        "price": 45
       },
       {
@@ -72088,7 +71884,7 @@
     "New"
    ],
    "rating": 4.9,
-   "reviews": 69,
+   "reviews": 70,
    "options": [
     {
      "name": "Color",
@@ -72461,7 +72257,7 @@
     "Bundle & Save"
    ],
    "rating": 4.7,
-   "reviews": 63037,
+   "reviews": 63047,
    "options": [
     {
      "name": "Color",
@@ -73410,7 +73206,7 @@
     "New"
    ],
    "rating": 4.8,
-   "reviews": 6994,
+   "reviews": 6996,
    "options": [
     {
      "name": "Color",
@@ -74068,13 +73864,6 @@
        "price": 65
       },
       {
-       "id": "39866602979410",
-       "color": "slate",
-       "edition": "standard",
-       "label": "Rectangle Pan – Slate",
-       "price": 65
-      },
-      {
        "id": "40363308318802",
        "color": "black",
        "edition": "iconics",
@@ -74207,13 +73996,6 @@
        "price": 45
       },
       {
-       "id": "39866603208786",
-       "color": "slate",
-       "edition": "standard",
-       "label": "Square Pan – Slate",
-       "price": 45
-      },
-      {
        "id": "39866603241554",
        "color": "perracotta",
        "edition": "standard",
@@ -74280,13 +74062,6 @@
        "price": 45
       },
       {
-       "id": "39866602520658",
-       "color": "slate",
-       "edition": "standard",
-       "label": "Loaf Pan – Slate",
-       "price": 45
-      },
-      {
        "id": "39866602553426",
        "color": "perracotta",
        "edition": "standard",
@@ -74350,13 +74125,6 @@
        "color": "navy",
        "edition": "standard",
        "label": "Circle Pan – Navy",
-       "price": 45
-      },
-      {
-       "id": "39866602258514",
-       "color": "slate",
-       "edition": "standard",
-       "label": "Circle Pan – Slate",
        "price": 45
       },
       {
@@ -74502,13 +74270,6 @@
        "price": 65
       },
       {
-       "id": "42248969519186",
-       "color": "slate",
-       "edition": "standard",
-       "label": "Pizza Pan – Slate",
-       "price": 65
-      },
-      {
        "id": "42248969551954",
        "color": "gray",
        "edition": "standard",
@@ -74572,13 +74333,6 @@
        "color": "navy",
        "edition": "standard",
        "label": "Fluted Cake Pan – Navy",
-       "price": 65
-      },
-      {
-       "id": "42248968634450",
-       "color": "slate",
-       "edition": "standard",
-       "label": "Fluted Cake Pan – Slate",
        "price": 65
       },
       {
@@ -74721,13 +74475,6 @@
        "price": 55
       },
       {
-       "id": "42248968339538",
-       "color": "slate",
-       "edition": "standard",
-       "label": "24 Cup Mini Muffin Pan – Slate",
-       "price": 55
-      },
-      {
        "id": "42248968372306",
        "color": "gray",
        "edition": "standard",
@@ -74819,13 +74566,6 @@
        "color": "marigold",
        "edition": "standard",
        "label": "Small Baking Sheet – Marigold",
-       "price": 45
-      },
-      {
-       "id": "41311132155986",
-       "color": "slate",
-       "edition": "standard",
-       "label": "Small Baking Sheet – Slate",
        "price": 45
       },
       {
@@ -75153,7 +74893,7 @@
     "New"
    ],
    "rating": 4.8,
-   "reviews": 33251,
+   "reviews": 33254,
    "options": [
     {
      "name": "Color",
@@ -75816,7 +75556,7 @@
     "Best Seller"
    ],
    "rating": 4.8,
-   "reviews": 35449,
+   "reviews": 35455,
    "options": [
     {
      "name": "Color",
@@ -76585,7 +76325,7 @@
     "🔥 SELLING FAST"
    ],
    "rating": 4.8,
-   "reviews": 23614,
+   "reviews": 23619,
    "options": [
     {
      "name": "Color",
@@ -76990,7 +76730,7 @@
     "New"
    ],
    "rating": 4.8,
-   "reviews": 7465,
+   "reviews": 7468,
    "options": [
     {
      "name": "Color",
@@ -77493,7 +77233,7 @@
     "New"
    ],
    "rating": 4.8,
-   "reviews": 27985,
+   "reviews": 27988,
    "options": [
     {
      "name": "Color",

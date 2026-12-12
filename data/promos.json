@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11",
+ "updatedAt": "2026-12-12",
  "current": {
   "holidayEnabled": true,
   "tierPricing": {
@@ -563,7 +563,7 @@
    "key": "banner:congrats! free mini glass airtight set* has been added to your cart!",
    "title": "Congrats! FREE Mini Glass Airtight Set* has been added to your cart!",
    "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "kind": "gift",
@@ -577,35 +577,299 @@
     "group": "control"
    },
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "kind": "banner",
    "key": "banner:carts $725*+ receive a free mini glass airtight set",
    "title": "Carts $725*+ receive a FREE Mini Glass Airtight Set",
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "kind": "banner",
    "key": "banner:25% off + free mini glass airtight set",
    "title": "25% Off + Free Mini Glass Airtight Set",
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "kind": "banner",
    "key": "banner:save up to 25% off + unlock a free mini glass airtight set",
    "title": "Save up to 25% off + unlock a Free Mini Glass Airtight Set",
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
   },
   {
    "kind": "banner",
    "key": "banner:limited time | save 47% on our best-selling cookware sets | shop now →",
    "title": "LIMITED TIME | Save 47% on Our Best-Selling Cookware Sets | Shop Now →",
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-12-11"
+   "lastSeen": "2026-12-12"
+  },
+  {
+   "kind": "tiers",
+   "key": "tiers:15@85,20@425,25@525",
+   "title": "Spend tiers: 15% off at $85, 20% off at $425, 25% off at $525",
+   "detail": {
+    "tiers": [
+     {
+      "threshold": 85,
+      "percentOff": 15
+     },
+     {
+      "threshold": 425,
+      "percentOff": 20
+     },
+     {
+      "threshold": 525,
+      "percentOff": 25
+     }
+    ]
+   },
+   "firstSeen": "2026-11-24",
+   "lastSeen": "2026-12-12"
+  },
+  {
+   "kind": "tier-price",
+   "key": "tier-price:mini-fry-pan:425:89",
+   "title": "mini-fry-pan drops to $89 once the cart reaches $425",
+   "detail": {
+    "handle": "mini-fry-pan",
+    "threshold": 425,
+    "prices": [
+     89
+    ]
+   },
+   "firstSeen": "2026-11-24",
+   "lastSeen": "2026-12-12"
+  },
+  {
+   "kind": "tier-price",
+   "key": "tier-price:square-butcher-block:425:89",
+   "title": "square-butcher-block drops to $89 once the cart reaches $425",
+   "detail": {
+    "handle": "square-butcher-block",
+    "threshold": 425,
+    "prices": [
+     89
+    ]
+   },
+   "firstSeen": "2026-11-24",
+   "lastSeen": "2026-12-12"
+  },
+  {
+   "kind": "tier-price",
+   "key": "tier-price:mini-utensil-set:425:89",
+   "title": "mini-utensil-set drops to $89 once the cart reaches $425",
+   "detail": {
+    "handle": "mini-utensil-set",
+    "threshold": 425,
+    "prices": [
+     89
+    ]
+   },
+   "firstSeen": "2026-11-24",
+   "lastSeen": "2026-12-12"
+  },
+  {
+   "kind": "tier-price",
+   "key": "tier-price:glass-airtight-container-set:525:199",
+   "title": "glass-airtight-container-set drops to $199 once the cart reaches $525",
+   "detail": {
+    "handle": "glass-airtight-container-set",
+    "threshold": 525,
+    "prices": [
+     199
+    ]
+   },
+   "firstSeen": "2026-11-24",
+   "lastSeen": "2026-12-12"
+  },
+  {
+   "kind": "tier-price",
+   "key": "tier-price:baking-sheet-duo:525:89",
+   "title": "baking-sheet-duo drops to $89 once the cart reaches $525",
+   "detail": {
+    "handle": "baking-sheet-duo",
+    "threshold": 525,
+    "prices": [
+     89
+    ]
+   },
+   "firstSeen": "2026-11-24",
+   "lastSeen": "2026-12-12"
+  },
+  {
+   "kind": "tier-price",
+   "key": "tier-price:better-baking-bundle:525:599",
+   "title": "better-baking-bundle drops to $599 once the cart reaches $525",
+   "detail": {
+    "handle": "better-baking-bundle",
+    "threshold": 525,
+    "prices": [
+     599
+    ]
+   },
+   "firstSeen": "2026-11-24",
+   "lastSeen": "2026-12-12"
+  },
+  {
+   "kind": "tier-price",
+   "key": "tier-price:cast-iron-set:525:499",
+   "title": "cast-iron-set drops to $499 once the cart reaches $525",
+   "detail": {
+    "handle": "cast-iron-set",
+    "threshold": 525,
+    "prices": [
+     499
+    ]
+   },
+   "firstSeen": "2026-11-24",
+   "lastSeen": "2026-12-12"
+  },
+  {
+   "kind": "tier-price",
+   "key": "tier-price:circle-pan-duo:525:89",
+   "title": "circle-pan-duo drops to $89 once the cart reaches $525",
+   "detail": {
+    "handle": "circle-pan-duo",
+    "threshold": 525,
+    "prices": [
+     89
+    ]
+   },
+   "firstSeen": "2026-11-24",
+   "lastSeen": "2026-12-12"
+  },
+  {
+   "kind": "tier-price",
+   "key": "tier-price:cookware-cookware-plus-and-minis-duo:525:899",
+   "title": "cookware-cookware-plus-and-minis-duo drops to $899 once the cart reaches $525",
+   "detail": {
+    "handle": "cookware-cookware-plus-and-minis-duo",
+    "threshold": 525,
+    "prices": [
+     899
+    ]
+   },
+   "firstSeen": "2026-11-24",
+   "lastSeen": "2026-12-12"
+  },
+  {
+   "kind": "tier-price",
+   "key": "tier-price:cookware-bakeware-minis-duo-bundle:525:799",
+   "title": "cookware-bakeware-minis-duo-bundle drops to $799 once the cart reaches $525",
+   "detail": {
+    "handle": "cookware-bakeware-minis-duo-bundle",
+    "threshold": 525,
+    "prices": [
+     799
+    ]
+   },
+   "firstSeen": "2026-11-24",
+   "lastSeen": "2026-12-12"
+  },
+  {
+   "kind": "tier-price",
+   "key": "tier-price:enameled-cast-iron-skillet-trio:525:399",
+   "title": "enameled-cast-iron-skillet-trio drops to $399 once the cart reaches $525",
+   "detail": {
+    "handle": "enameled-cast-iron-skillet-trio",
+    "threshold": 525,
+    "prices": [
+     399
+    ]
+   },
+   "firstSeen": "2026-11-24",
+   "lastSeen": "2026-12-12"
+  },
+  {
+   "kind": "tier-price",
+   "key": "tier-price:ultimate-glass-airtight-storage-set:525:399",
+   "title": "ultimate-glass-airtight-storage-set drops to $399 once the cart reaches $525",
+   "detail": {
+    "handle": "ultimate-glass-airtight-storage-set",
+    "threshold": 525,
+    "prices": [
+     399
+    ]
+   },
+   "firstSeen": "2026-11-24",
+   "lastSeen": "2026-12-12"
+  },
+  {
+   "kind": "gift",
+   "key": "gift:cast-iron-dutch-oven-and-lid-gwp:906.25:flat20",
+   "title": "Free 6.5 qt Enameled Cast Iron Dutch Oven - GWP when the cart reaches $906.25 before discounts (flat20 shoppers)",
+   "detail": {
+    "giftHandle": "cast-iron-dutch-oven-and-lid-gwp",
+    "giftTitle": "6.5 qt Enameled Cast Iron Dutch Oven - GWP",
+    "threshold": 906.25,
+    "bar": "Holiday Tiers - 2 Tiers",
+    "group": "flat20"
+   },
+   "firstSeen": "2026-11-24",
+   "lastSeen": "2026-12-12"
+  },
+  {
+   "kind": "shipping",
+   "key": "shipping:90",
+   "title": "Free shipping on orders $90+",
+   "detail": {
+    "threshold": 90
+   },
+   "firstSeen": "2026-11-24",
+   "lastSeen": "2026-12-12"
+  },
+  {
+   "kind": "banner",
+   "key": "banner:our biggest sale of the year",
+   "title": "Our Biggest Sale of the Year",
+   "firstSeen": "2026-11-24",
+   "lastSeen": "2026-12-12"
+  },
+  {
+   "kind": "add-on",
+   "key": "add-on:kitchen-utensil-holder:utensil-set:amount:25",
+   "title": "kitchen-utensil-holder $25 off when added with utensil-set",
+   "detail": {
+    "host": "utensil-set",
+    "handle": "kitchen-utensil-holder",
+    "type": "amount",
+    "value": 25,
+    "label": "Utensil Holder"
+   },
+   "firstSeen": "2026-11-24",
+   "lastSeen": "2026-12-12"
+  },
+  {
+   "kind": "add-on",
+   "key": "add-on:kitchen-utensil-holder:mini-utensil-set:amount:25",
+   "title": "kitchen-utensil-holder $25 off when added with mini-utensil-set",
+   "detail": {
+    "host": "mini-utensil-set",
+    "handle": "kitchen-utensil-holder",
+    "type": "amount",
+    "value": 25,
+    "label": "Utensil Holder"
+   },
+   "firstSeen": "2026-11-24",
+   "lastSeen": "2026-12-12"
+  },
+  {
+   "kind": "add-on",
+   "key": "add-on:kitchen-utensil-holder:utensil-and-minis-set:amount:25",
+   "title": "kitchen-utensil-holder $25 off when added with utensil-and-minis-set",
+   "detail": {
+    "host": "utensil-and-minis-set",
+    "handle": "kitchen-utensil-holder",
+    "type": "amount",
+    "value": 25,
+    "label": "Utensil Holder"
+   },
+   "firstSeen": "2026-11-24",
+   "lastSeen": "2026-12-12"
   },
   {
    "kind": "banner",
@@ -633,270 +897,6 @@
    "key": "banner:48% off",
    "title": "48% off",
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-11"
-  },
-  {
-   "kind": "tiers",
-   "key": "tiers:15@85,20@425,25@525",
-   "title": "Spend tiers: 15% off at $85, 20% off at $425, 25% off at $525",
-   "detail": {
-    "tiers": [
-     {
-      "threshold": 85,
-      "percentOff": 15
-     },
-     {
-      "threshold": 425,
-      "percentOff": 20
-     },
-     {
-      "threshold": 525,
-      "percentOff": 25
-     }
-    ]
-   },
-   "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-11"
-  },
-  {
-   "kind": "tier-price",
-   "key": "tier-price:mini-fry-pan:425:89",
-   "title": "mini-fry-pan drops to $89 once the cart reaches $425",
-   "detail": {
-    "handle": "mini-fry-pan",
-    "threshold": 425,
-    "prices": [
-     89
-    ]
-   },
-   "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-11"
-  },
-  {
-   "kind": "tier-price",
-   "key": "tier-price:square-butcher-block:425:89",
-   "title": "square-butcher-block drops to $89 once the cart reaches $425",
-   "detail": {
-    "handle": "square-butcher-block",
-    "threshold": 425,
-    "prices": [
-     89
-    ]
-   },
-   "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-11"
-  },
-  {
-   "kind": "tier-price",
-   "key": "tier-price:mini-utensil-set:425:89",
-   "title": "mini-utensil-set drops to $89 once the cart reaches $425",
-   "detail": {
-    "handle": "mini-utensil-set",
-    "threshold": 425,
-    "prices": [
-     89
-    ]
-   },
-   "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-11"
-  },
-  {
-   "kind": "tier-price",
-   "key": "tier-price:glass-airtight-container-set:525:199",
-   "title": "glass-airtight-container-set drops to $199 once the cart reaches $525",
-   "detail": {
-    "handle": "glass-airtight-container-set",
-    "threshold": 525,
-    "prices": [
-     199
-    ]
-   },
-   "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-11"
-  },
-  {
-   "kind": "tier-price",
-   "key": "tier-price:baking-sheet-duo:525:89",
-   "title": "baking-sheet-duo drops to $89 once the cart reaches $525",
-   "detail": {
-    "handle": "baking-sheet-duo",
-    "threshold": 525,
-    "prices": [
-     89
-    ]
-   },
-   "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-11"
-  },
-  {
-   "kind": "tier-price",
-   "key": "tier-price:better-baking-bundle:525:599",
-   "title": "better-baking-bundle drops to $599 once the cart reaches $525",
-   "detail": {
-    "handle": "better-baking-bundle",
-    "threshold": 525,
-    "prices": [
-     599
-    ]
-   },
-   "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-11"
-  },
-  {
-   "kind": "tier-price",
-   "key": "tier-price:cast-iron-set:525:499",
-   "title": "cast-iron-set drops to $499 once the cart reaches $525",
-   "detail": {
-    "handle": "cast-iron-set",
-    "threshold": 525,
-    "prices": [
-     499
-    ]
-   },
-   "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-11"
-  },
-  {
-   "kind": "tier-price",
-   "key": "tier-price:circle-pan-duo:525:89",
-   "title": "circle-pan-duo drops to $89 once the cart reaches $525",
-   "detail": {
-    "handle": "circle-pan-duo",
-    "threshold": 525,
-    "prices": [
-     89
-    ]
-   },
-   "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-11"
-  },
-  {
-   "kind": "tier-price",
-   "key": "tier-price:cookware-cookware-plus-and-minis-duo:525:899",
-   "title": "cookware-cookware-plus-and-minis-duo drops to $899 once the cart reaches $525",
-   "detail": {
-    "handle": "cookware-cookware-plus-and-minis-duo",
-    "threshold": 525,
-    "prices": [
-     899
-    ]
-   },
-   "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-11"
-  },
-  {
-   "kind": "tier-price",
-   "key": "tier-price:cookware-bakeware-minis-duo-bundle:525:799",
-   "title": "cookware-bakeware-minis-duo-bundle drops to $799 once the cart reaches $525",
-   "detail": {
-    "handle": "cookware-bakeware-minis-duo-bundle",
-    "threshold": 525,
-    "prices": [
-     799
-    ]
-   },
-   "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-11"
-  },
-  {
-   "kind": "tier-price",
-   "key": "tier-price:enameled-cast-iron-skillet-trio:525:399",
-   "title": "enameled-cast-iron-skillet-trio drops to $399 once the cart reaches $525",
-   "detail": {
-    "handle": "enameled-cast-iron-skillet-trio",
-    "threshold": 525,
-    "prices": [
-     399
-    ]
-   },
-   "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-11"
-  },
-  {
-   "kind": "tier-price",
-   "key": "tier-price:ultimate-glass-airtight-storage-set:525:399",
-   "title": "ultimate-glass-airtight-storage-set drops to $399 once the cart reaches $525",
-   "detail": {
-    "handle": "ultimate-glass-airtight-storage-set",
-    "threshold": 525,
-    "prices": [
-     399
-    ]
-   },
-   "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-11"
-  },
-  {
-   "kind": "gift",
-   "key": "gift:cast-iron-dutch-oven-and-lid-gwp:906.25:flat20",
-   "title": "Free 6.5 qt Enameled Cast Iron Dutch Oven - GWP when the cart reaches $906.25 before discounts (flat20 shoppers)",
-   "detail": {
-    "giftHandle": "cast-iron-dutch-oven-and-lid-gwp",
-    "giftTitle": "6.5 qt Enameled Cast Iron Dutch Oven - GWP",
-    "threshold": 906.25,
-    "bar": "Holiday Tiers - 2 Tiers",
-    "group": "flat20"
-   },
-   "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-11"
-  },
-  {
-   "kind": "shipping",
-   "key": "shipping:90",
-   "title": "Free shipping on orders $90+",
-   "detail": {
-    "threshold": 90
-   },
-   "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-11"
-  },
-  {
-   "kind": "banner",
-   "key": "banner:our biggest sale of the year",
-   "title": "Our Biggest Sale of the Year",
-   "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-11"
-  },
-  {
-   "kind": "add-on",
-   "key": "add-on:kitchen-utensil-holder:utensil-set:amount:25",
-   "title": "kitchen-utensil-holder $25 off when added with utensil-set",
-   "detail": {
-    "host": "utensil-set",
-    "handle": "kitchen-utensil-holder",
-    "type": "amount",
-    "value": 25,
-    "label": "Utensil Holder"
-   },
-   "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-11"
-  },
-  {
-   "kind": "add-on",
-   "key": "add-on:kitchen-utensil-holder:mini-utensil-set:amount:25",
-   "title": "kitchen-utensil-holder $25 off when added with mini-utensil-set",
-   "detail": {
-    "host": "mini-utensil-set",
-    "handle": "kitchen-utensil-holder",
-    "type": "amount",
-    "value": 25,
-    "label": "Utensil Holder"
-   },
-   "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-11"
-  },
-  {
-   "kind": "add-on",
-   "key": "add-on:kitchen-utensil-holder:utensil-and-minis-set:amount:25",
-   "title": "kitchen-utensil-holder $25 off when added with utensil-and-minis-set",
-   "detail": {
-    "host": "utensil-and-minis-set",
-    "handle": "kitchen-utensil-holder",
-    "type": "amount",
-    "value": 25,
-    "label": "Utensil Holder"
-   },
-   "firstSeen": "2026-11-24",
    "lastSeen": "2026-12-11"
   },
   {

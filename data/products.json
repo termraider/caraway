@@ -244,7 +244,7 @@
      "sku": "CW-CSET-R08",
      "price": 595,
      "compareAt": 775,
-     "available": true,
+     "available": false,
      "availability": null,
      "discontinued": null,
      "edition": "Iconics",
@@ -15264,7 +15264,7 @@
     "💖 Most Loved"
    ],
    "rating": 4.7,
-   "reviews": 6810,
+   "reviews": 6811,
    "options": [
     {
      "name": "Color",
@@ -21970,7 +21970,7 @@
     "💖 Most Loved"
    ],
    "rating": 4.7,
-   "reviews": 4964,
+   "reviews": 4965,
    "options": [
     {
      "name": "Material",
@@ -26888,7 +26888,7 @@
      "sku": null,
      "price": 865,
      "compareAt": 1075,
-     "available": true,
+     "available": false,
      "availability": null,
      "discontinued": null,
      "edition": "Iconics",
@@ -29100,7 +29100,7 @@
      "sku": null,
      "price": 1460,
      "compareAt": 1820,
-     "available": true,
+     "available": false,
      "availability": null,
      "discontinued": null,
      "edition": "Iconics",
@@ -30494,7 +30494,7 @@
      "sku": null,
      "price": 1560,
      "compareAt": 1910,
-     "available": true,
+     "available": false,
      "availability": null,
      "discontinued": null,
      "edition": "Iconics",
@@ -31606,7 +31606,7 @@
      "sku": null,
      "price": 1190,
      "compareAt": 1520,
-     "available": true,
+     "available": false,
      "availability": null,
      "discontinued": null,
      "edition": "Iconics",
@@ -33499,7 +33499,7 @@
     "⚡ Trending"
    ],
    "rating": 4.7,
-   "reviews": 10550,
+   "reviews": 10551,
    "options": [
     {
      "name": "Color",
@@ -36186,7 +36186,7 @@
      "sku": null,
      "price": 2255,
      "compareAt": 2860,
-     "available": true,
+     "available": false,
      "availability": null,
      "discontinued": null,
      "edition": "Iconics",
@@ -37580,7 +37580,7 @@
      "sku": null,
      "price": 1290,
      "compareAt": 1725,
-     "available": true,
+     "available": false,
      "availability": null,
      "discontinued": null,
      "edition": "Iconics",
@@ -56411,7 +56411,7 @@
     "NO PLASTIC"
    ],
    "rating": 4.7,
-   "reviews": 5395,
+   "reviews": 5396,
    "options": [
     {
      "name": "Title",
@@ -56920,7 +56920,7 @@
     "Kitchen Essential"
    ],
    "rating": 4.7,
-   "reviews": 4997,
+   "reviews": 4998,
    "options": [
     {
      "name": "Color",
@@ -66596,7 +66596,7 @@
     "New"
    ],
    "rating": 4.7,
-   "reviews": 6664,
+   "reviews": 6665,
    "options": [
     {
      "name": "Color",
@@ -71783,7 +71783,7 @@
     "Bundle & Save"
    ],
    "rating": 4.7,
-   "reviews": 63261,
+   "reviews": 63262,
    "options": [
     {
      "name": "Color",

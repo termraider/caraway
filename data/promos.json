@@ -526,7 +526,12 @@
   },
   "cartDiscounts": "{\"enabled\":false}",
   "promoText": [
-   "LIMITED TIME | Save 47% on Our Best-Selling Cookware Sets | Shop Now →",
+   "LIMITED TIME | Save 47% on Our 16-Piece Cookware Set With Storage | Shop Now →",
+   "47% Off Cookware With Storage | Shop Now →",
+   "47% off",
+   "48% off",
+   "45% off",
+   "43% off",
    "Carts $725*+ receive a FREE Mini Glass Airtight Set",
    "25% Off + Free Mini Glass Airtight Set",
    "Congrats! FREE Mini Glass Airtight Set* has been added to your cart!",
@@ -558,6 +563,20 @@
   ]
  },
  "log": [
+  {
+   "kind": "banner",
+   "key": "banner:limited time | save 47% on our 16-piece cookware set with storage | shop now →",
+   "title": "LIMITED TIME | Save 47% on Our 16-Piece Cookware Set With Storage | Shop Now →",
+   "firstSeen": "2026-12-20",
+   "lastSeen": "2026-12-20"
+  },
+  {
+   "kind": "banner",
+   "key": "banner:47% off cookware with storage | shop now →",
+   "title": "47% Off Cookware With Storage | Shop Now →",
+   "firstSeen": "2026-12-20",
+   "lastSeen": "2026-12-20"
+  },
   {
    "kind": "banner",
    "key": "banner:congrats! free mini glass airtight set* has been added to your cart!",
@@ -605,6 +624,34 @@
    "key": "banner:limited time | save 47% on our best-selling cookware sets | shop now →",
    "title": "LIMITED TIME | Save 47% on Our Best-Selling Cookware Sets | Shop Now →",
    "firstSeen": "2026-11-27",
+   "lastSeen": "2026-12-20"
+  },
+  {
+   "kind": "banner",
+   "key": "banner:47% off",
+   "title": "47% off",
+   "firstSeen": "2026-11-26",
+   "lastSeen": "2026-12-20"
+  },
+  {
+   "kind": "banner",
+   "key": "banner:43% off",
+   "title": "43% off",
+   "firstSeen": "2026-11-26",
+   "lastSeen": "2026-12-20"
+  },
+  {
+   "kind": "banner",
+   "key": "banner:45% off",
+   "title": "45% off",
+   "firstSeen": "2026-11-26",
+   "lastSeen": "2026-12-20"
+  },
+  {
+   "kind": "banner",
+   "key": "banner:48% off",
+   "title": "48% off",
+   "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-20"
   },
   {
@@ -876,34 +923,6 @@
    "key": "banner:limited time | save 47% on our cookware & minis set | shop now →",
    "title": "LIMITED TIME | Save 47% on Our Cookware & Minis Set | Shop Now →",
    "firstSeen": "2026-12-19",
-   "lastSeen": "2026-12-19"
-  },
-  {
-   "kind": "banner",
-   "key": "banner:47% off",
-   "title": "47% off",
-   "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-19"
-  },
-  {
-   "kind": "banner",
-   "key": "banner:43% off",
-   "title": "43% off",
-   "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-19"
-  },
-  {
-   "kind": "banner",
-   "key": "banner:45% off",
-   "title": "45% off",
-   "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-19"
-  },
-  {
-   "kind": "banner",
-   "key": "banner:48% off",
-   "title": "48% off",
-   "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-19"
   },
   {

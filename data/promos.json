@@ -526,11 +526,7 @@
   },
   "cartDiscounts": "{\"enabled\":false}",
   "promoText": [
-   "LIMITED TIME | Save 47% on Our Cookware & Minis Set | Shop Now →",
-   "47% off",
-   "48% off",
-   "45% off",
-   "43% off",
+   "LIMITED TIME | Save 47% on Our Best-Selling Cookware Sets | Shop Now →",
    "Carts $725*+ receive a FREE Mini Glass Airtight Set",
    "25% Off + Free Mini Glass Airtight Set",
    "Congrats! FREE Mini Glass Airtight Set* has been added to your cart!",
@@ -609,6 +605,13 @@
    "key": "banner:save up to 25% off + unlock a free mini glass airtight set",
    "title": "Save up to 25% off + unlock a Free Mini Glass Airtight Set",
    "firstSeen": "2026-12-02",
+   "lastSeen": "2026-12-22"
+  },
+  {
+   "kind": "banner",
+   "key": "banner:limited time | save 47% on our best-selling cookware sets | shop now →",
+   "title": "LIMITED TIME | Save 47% on Our Best-Selling Cookware Sets | Shop Now →",
+   "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-22"
   },
   {
@@ -916,13 +919,6 @@
    "title": "47% Off Cookware With Storage | Shop Now →",
    "firstSeen": "2026-12-20",
    "lastSeen": "2026-12-21"
-  },
-  {
-   "kind": "banner",
-   "key": "banner:limited time | save 47% on our best-selling cookware sets | shop now →",
-   "title": "LIMITED TIME | Save 47% on Our Best-Selling Cookware Sets | Shop Now →",
-   "firstSeen": "2026-11-27",
-   "lastSeen": "2026-12-20"
   },
   {
    "kind": "banner",

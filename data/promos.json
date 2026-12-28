@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27",
+ "updatedAt": "2026-12-28",
  "current": {
   "holidayEnabled": true,
   "tierPricing": {
@@ -7,7 +7,17 @@
     {
      "threshold": 85,
      "percentOff": 15,
-     "prices": {}
+     "prices": {
+      "deluxe-cookware-set": {
+       "43055559540818": 1120
+      },
+      "cookware-sets": {
+       "43055559475282": 795
+      },
+      "minis-duo": {
+       "43055559508050": 325
+      }
+     }
     },
     {
      "threshold": 425,
@@ -26,6 +36,15 @@
       },
       "mini-utensil-set": {
        "42116320100434": 89
+      },
+      "deluxe-cookware-set": {
+       "43055559540818": 1120
+      },
+      "cookware-sets": {
+       "43055559475282": 795
+      },
+      "minis-duo": {
+       "43055559508050": 325
       }
      }
     },
@@ -100,6 +119,15 @@
        "42377937387602": 399,
        "42377937420370": 399,
        "42377937453138": 399
+      },
+      "deluxe-cookware-set": {
+       "43055559540818": 1120
+      },
+      "cookware-sets": {
+       "43055559475282": 795
+      },
+      "minis-duo": {
+       "43055559508050": 325
       }
      }
     }
@@ -195,7 +223,8 @@
        "41234336251986": 499,
        "41234336284754": 499,
        "41234336317522": 499,
-       "41234336350290": 499
+       "41234336350290": 499,
+       "43055559540818": 1120
       },
       "family-time-bundle": {
        "42022807339090": 799,
@@ -218,6 +247,12 @@
        "42277560746066": 999,
        "42277560778834": 999,
        "42277560811602": 999
+      },
+      "cookware-sets": {
+       "43055559475282": 795
+      },
+      "minis-duo": {
+       "43055559508050": 325
       }
      }
     }
@@ -563,11 +598,137 @@
  },
  "log": [
   {
+   "kind": "tier-price",
+   "key": "tier-price:deluxe-cookware-set:85:1120",
+   "title": "deluxe-cookware-set drops to $1120 once the cart reaches $85",
+   "detail": {
+    "handle": "deluxe-cookware-set",
+    "threshold": 85,
+    "prices": [
+     1120
+    ]
+   },
+   "firstSeen": "2026-12-28",
+   "lastSeen": "2026-12-28"
+  },
+  {
+   "kind": "tier-price",
+   "key": "tier-price:cookware-sets:85:795",
+   "title": "cookware-sets drops to $795 once the cart reaches $85",
+   "detail": {
+    "handle": "cookware-sets",
+    "threshold": 85,
+    "prices": [
+     795
+    ]
+   },
+   "firstSeen": "2026-12-28",
+   "lastSeen": "2026-12-28"
+  },
+  {
+   "kind": "tier-price",
+   "key": "tier-price:minis-duo:85:325",
+   "title": "minis-duo drops to $325 once the cart reaches $85",
+   "detail": {
+    "handle": "minis-duo",
+    "threshold": 85,
+    "prices": [
+     325
+    ]
+   },
+   "firstSeen": "2026-12-28",
+   "lastSeen": "2026-12-28"
+  },
+  {
+   "kind": "tier-price",
+   "key": "tier-price:deluxe-cookware-set:425:1120",
+   "title": "deluxe-cookware-set drops to $1120 once the cart reaches $425",
+   "detail": {
+    "handle": "deluxe-cookware-set",
+    "threshold": 425,
+    "prices": [
+     1120
+    ]
+   },
+   "firstSeen": "2026-12-28",
+   "lastSeen": "2026-12-28"
+  },
+  {
+   "kind": "tier-price",
+   "key": "tier-price:cookware-sets:425:795",
+   "title": "cookware-sets drops to $795 once the cart reaches $425",
+   "detail": {
+    "handle": "cookware-sets",
+    "threshold": 425,
+    "prices": [
+     795
+    ]
+   },
+   "firstSeen": "2026-12-28",
+   "lastSeen": "2026-12-28"
+  },
+  {
+   "kind": "tier-price",
+   "key": "tier-price:minis-duo:425:325",
+   "title": "minis-duo drops to $325 once the cart reaches $425",
+   "detail": {
+    "handle": "minis-duo",
+    "threshold": 425,
+    "prices": [
+     325
+    ]
+   },
+   "firstSeen": "2026-12-28",
+   "lastSeen": "2026-12-28"
+  },
+  {
+   "kind": "tier-price",
+   "key": "tier-price:deluxe-cookware-set:525:1120",
+   "title": "deluxe-cookware-set drops to $1120 once the cart reaches $525",
+   "detail": {
+    "handle": "deluxe-cookware-set",
+    "threshold": 525,
+    "prices": [
+     1120
+    ]
+   },
+   "firstSeen": "2026-12-28",
+   "lastSeen": "2026-12-28"
+  },
+  {
+   "kind": "tier-price",
+   "key": "tier-price:cookware-sets:525:795",
+   "title": "cookware-sets drops to $795 once the cart reaches $525",
+   "detail": {
+    "handle": "cookware-sets",
+    "threshold": 525,
+    "prices": [
+     795
+    ]
+   },
+   "firstSeen": "2026-12-28",
+   "lastSeen": "2026-12-28"
+  },
+  {
+   "kind": "tier-price",
+   "key": "tier-price:minis-duo:525:325",
+   "title": "minis-duo drops to $325 once the cart reaches $525",
+   "detail": {
+    "handle": "minis-duo",
+    "threshold": 525,
+    "prices": [
+     325
+    ]
+   },
+   "firstSeen": "2026-12-28",
+   "lastSeen": "2026-12-28"
+  },
+  {
    "kind": "banner",
    "key": "banner:congrats! free mini glass airtight set* has been added to your cart!",
    "title": "Congrats! FREE Mini Glass Airtight Set* has been added to your cart!",
    "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-27"
+   "lastSeen": "2026-12-28"
   },
   {
    "kind": "gift",
@@ -581,63 +742,63 @@
     "group": "control"
    },
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-27"
+   "lastSeen": "2026-12-28"
   },
   {
    "kind": "banner",
    "key": "banner:carts $725*+ receive a free mini glass airtight set",
    "title": "Carts $725*+ receive a FREE Mini Glass Airtight Set",
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-27"
+   "lastSeen": "2026-12-28"
   },
   {
    "kind": "banner",
    "key": "banner:25% off + free mini glass airtight set",
    "title": "25% Off + Free Mini Glass Airtight Set",
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-27"
+   "lastSeen": "2026-12-28"
   },
   {
    "kind": "banner",
    "key": "banner:save up to 25% off + unlock a free mini glass airtight set",
    "title": "Save up to 25% off + unlock a Free Mini Glass Airtight Set",
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-27"
+   "lastSeen": "2026-12-28"
   },
   {
    "kind": "banner",
    "key": "banner:limited time | save 47% on our best-selling cookware sets | shop now →",
    "title": "LIMITED TIME | Save 47% on Our Best-Selling Cookware Sets | Shop Now →",
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-12-27"
+   "lastSeen": "2026-12-28"
   },
   {
    "kind": "banner",
    "key": "banner:47% off",
    "title": "47% off",
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-27"
+   "lastSeen": "2026-12-28"
   },
   {
    "kind": "banner",
    "key": "banner:43% off",
    "title": "43% off",
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-27"
+   "lastSeen": "2026-12-28"
   },
   {
    "kind": "banner",
    "key": "banner:45% off",
    "title": "45% off",
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-27"
+   "lastSeen": "2026-12-28"
   },
   {
    "kind": "banner",
    "key": "banner:48% off",
    "title": "48% off",
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-27"
+   "lastSeen": "2026-12-28"
   },
   {
    "kind": "tiers",
@@ -660,7 +821,7 @@
     ]
    },
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-27"
+   "lastSeen": "2026-12-28"
   },
   {
    "kind": "tier-price",
@@ -674,7 +835,7 @@
     ]
    },
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-27"
+   "lastSeen": "2026-12-28"
   },
   {
    "kind": "tier-price",
@@ -688,7 +849,7 @@
     ]
    },
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-27"
+   "lastSeen": "2026-12-28"
   },
   {
    "kind": "tier-price",
@@ -702,7 +863,7 @@
     ]
    },
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-27"
+   "lastSeen": "2026-12-28"
   },
   {
    "kind": "tier-price",
@@ -716,7 +877,7 @@
     ]
    },
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-27"
+   "lastSeen": "2026-12-28"
   },
   {
    "kind": "tier-price",
@@ -730,7 +891,7 @@
     ]
    },
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-27"
+   "lastSeen": "2026-12-28"
   },
   {
    "kind": "tier-price",
@@ -744,7 +905,7 @@
     ]
    },
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-27"
+   "lastSeen": "2026-12-28"
   },
   {
    "kind": "tier-price",
@@ -758,7 +919,7 @@
     ]
    },
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-27"
+   "lastSeen": "2026-12-28"
   },
   {
    "kind": "tier-price",
@@ -772,7 +933,7 @@
     ]
    },
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-27"
+   "lastSeen": "2026-12-28"
   },
   {
    "kind": "tier-price",
@@ -786,7 +947,7 @@
     ]
    },
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-27"
+   "lastSeen": "2026-12-28"
   },
   {
    "kind": "tier-price",
@@ -800,7 +961,7 @@
     ]
    },
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-27"
+   "lastSeen": "2026-12-28"
   },
   {
    "kind": "tier-price",
@@ -814,7 +975,7 @@
     ]
    },
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-27"
+   "lastSeen": "2026-12-28"
   },
   {
    "kind": "tier-price",
@@ -828,7 +989,7 @@
     ]
    },
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-27"
+   "lastSeen": "2026-12-28"
   },
   {
    "kind": "gift",
@@ -842,7 +1003,7 @@
     "group": "flat20"
    },
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-27"
+   "lastSeen": "2026-12-28"
   },
   {
    "kind": "shipping",
@@ -852,14 +1013,14 @@
     "threshold": 90
    },
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-27"
+   "lastSeen": "2026-12-28"
   },
   {
    "kind": "banner",
    "key": "banner:our biggest sale of the year",
    "title": "Our Biggest Sale of the Year",
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-27"
+   "lastSeen": "2026-12-28"
   },
   {
    "kind": "add-on",
@@ -873,7 +1034,7 @@
     "label": "Utensil Holder"
    },
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-27"
+   "lastSeen": "2026-12-28"
   },
   {
    "kind": "add-on",
@@ -887,7 +1048,7 @@
     "label": "Utensil Holder"
    },
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-27"
+   "lastSeen": "2026-12-28"
   },
   {
    "kind": "add-on",
@@ -901,7 +1062,7 @@
     "label": "Utensil Holder"
    },
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-27"
+   "lastSeen": "2026-12-28"
   },
   {
    "kind": "banner",
